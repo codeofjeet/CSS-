@@ -1,0 +1,37 @@
+image gallery in js
+https://www.youtube.com/watch?v=gzXyRa7jwk4
+-----------------
+Linear Gradients
+https://cssgradient.io/
+--------------------------------------------
+Box Shadow Property
+https://getcssscan.com/css-box-shadow-examples
+-----------------------------------------------
+Postion Examples
+ https://leannezhang.medium.com/difference-between-css-position-absolute-versus-relative-35f064384c6
+----------------------------------------------
+Color-Combinations
+https://colorhunt.co/
+https://www.figma.com/resource-library/color-combinations/
+https://coolors.co/palettes/trending
+https://webflow.com/blog/best-color-combinations
+-------------------------------------------------
+AI Text to Human
+https://ahrefs.com/writing-tools/ai-humanizer?
+-------------------------------------------------
+chat GPT
+https://chatgpt.com/
+-------------------
+free templates
+https://themewagon.com/theme-price/free/
+---------------
+https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_scroll_indicator
+https://www.w3schools.com/howto/howto_js_image_grid.asp
+-----------
+effect js
+https://prismic.io/blog/css-hover-effects
+https://web.dev/learn/css/animations
+https://prismic.io/blog/css-animation-examples
+-------------
+grid layout
+https://gridbyexample.com/examples/

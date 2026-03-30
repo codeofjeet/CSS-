@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex-Item-Property: Flex-Shorthand-One Value</title>
+
+    <style>
+        h1{
+            text-align: center;
+        }
+        .container{
+            width: 650px;
+            height: 200px;
+            margin: auto;
+            border: 1px solid black;
+            display: flex;
+        }
+
+        .container div{
+            width: 150px;
+            height: 150px;
+            background-color: brown;
+            margin: 10px; 
+            color: white;
+        }
+
+        #one{
+            flex: 1;
+        }
+
+        #two{
+            flex: 1;
+        }
+
+        /* Equivalent to: */
+        #three{
+            flex-grow: 1;
+            flex-shrink: 1;
+            flex-basis: 0%;
+        }
+
+        #four{
+            flex: 1;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Flex-Item-Property: Flex-Shorthand-One Value</h1>
+
+    <div class="container">
+        <div id="one">Firs Div</div>
+        <div id="two">Second Div :- Lorem ipsum dolor sit amet consectetur.</div>
+        <div id="three">Third Div :- Lorem, ipsum dolor.</div>
+        <div id="four">Four Div</div>
+    </div>
+</body>
+</html>

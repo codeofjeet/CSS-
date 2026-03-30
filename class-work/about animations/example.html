@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animation</title>
+    <style>
+        ol{
+            font-size: 20px;
+        }
+
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            animation: moveRight 2s linear 0s infinite alternate;
+        }
+
+        @keyframes moveRight {
+            from {
+                transform: translateX(0);
+            }
+            to {
+                transform: translateX(200px);
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Sub-properties of animation</h1>
+        <ol>
+            <li>animation-name</li>
+            <li>animation-duration</li>
+            <li>animation-timing-function</li>
+            <li>animation-delay</li>
+            <li>animation-iteration-count</li>
+            <li>animation-direction</li>
+            <li>animation-fill-mode</li>
+            <li>animation-play-state</li>
+        </ol>
+
+        <br/>
+        <hr>
+        <br/>
+
+        <div class="box"></div>
+</body>
+</html>

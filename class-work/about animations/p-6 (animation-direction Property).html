@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation-Direction Property</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        
+        div {
+            width: 100px;
+            height: 100px;
+            background: red;
+            position: relative;
+            animation: myfirst 5s infinite;
+            animation-direction: alternate;
+        }
+
+        h1{
+            position: relative;
+            text-align: center;
+            top: 50px; 
+            animation: topdown 2s linear;
+        }
+
+        @keyframes myfirst {
+            0%   {background: red; left: 0px; top: 0px; width: 100px; height: 100px;}
+            25%  {background: yellow; left: 200px; top: 0px; width: 125px; height: 125px;}
+            50%  {background: blue; left: 200px; top: 200px; width: 150px; height: 150px;}
+            75%  {background: green; left: 0px; top: 200px; width: 175px; height: 175px;}
+            100% {background: red; left: 0px; top: 0px; width: 200px; height: 200px;}
+        }
+
+        @keyframes topdown{
+            from {top:0px;}
+            to {top: 50px;}
+        }
+    </style>
+</head>
+<body>
+    <h1>Animation-Direction Property</h1>
+    <div></div>
+</body>
+</html>

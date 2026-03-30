@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex-Item-Property: Flex-Basis-Auto</title>
+
+    <style>
+        h1{
+            text-align: center;
+        }
+        .container{
+            width: 650px;
+            height: 200px;
+            margin: auto;
+            border: 1px solid black;
+            display: flex;
+        }
+
+        .container div{
+            width: 150px;
+            height: 150px;
+            background-color: brown;
+            margin: 10px; 
+            color: white;
+        }
+
+        #one{
+            width: 200px;
+            flex-basis: auto;
+        }
+
+        #two{
+            flex-basis: 1;
+        }
+
+        #three{
+            flex-basis: 1;
+        }
+
+        #four{
+            flex-basis: 1;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Flex-Item-Property: Flex-Basis-Auto</h1>
+
+    <div class="container">
+        <div id="one">Firs Div</div>
+        <div id="two">Second Div</div>
+        <div id="three">Third Div</div>
+        <div id="four">Four Div</div>
+    </div>
+</body>
+</html>

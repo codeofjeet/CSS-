@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    width: 100%;
+    height: auto;
+    background-color: black;
+}
+
+.topbar{
+    width: 100%;
+    height: auto;
+    background-color: rgb(51, 52, 53);
+    display: flex;
+    justify-content:space-between; 
+    align-items: center;
+    margin-top: 25px;
+}
+
+.logo{
+    width: 15%;
+    height: 40px;
+    margin: 10px 0px 10px 10px; 
+    display: flex;
+    justify-content:space-between; 
+}
+
+.left{
+    width: 25%;
+    height: 40px;
+}
+
+.right{
+    width: 65%;
+    height: 35px;
+}
+
+.navbar{
+    width: 45%;
+    height: 40px;
+     
+}
+
+.navbar ul{
+    list-style-type: none;
+    display: flex;
+    margin:10px;
+}
+
+.navbar ul a{
+    text-decoration: none;
+    font-size: 18px;
+    /* font-weight: 600; */
+    padding: 18px;
+    color: white;
+    transition: 2s;
+}
+
+.navbar ul a:hover{
+    color:yellow; 
+}
+
+#active{
+    color:yellow; 
+} 
+
+.social{
+    width: 12%;
+    height: 40px;
+    margin: 10px 10px 10px 0px; 
+    display: flex;
+    justify-content: space-around;
+}
+
+.social div{
+    width: 20%;
+    height: 35px;
+    margin-top: 3px;
+}
+
+.header .image{
+    width: 100%;
+    min-height: 550px;
+    background-image: url(image/homeimg.jpg); 
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.mainbody{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.mainbody .body-left{
+    width: 75%;
+    height: auto;
+    border: 1px solid black;
+}
+
+.mainbody .body-right{
+    width: 24%;
+    height: auto;
+    border: 1px solid black;
+}

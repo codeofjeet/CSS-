@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shorthand vs Individual Properties</title>
+    <style>
+        h1{
+            text-align: center;
+        }
+
+        .box {
+            width: 200px;
+            height: 200px;
+            background-color: green;
+            transition: width 3s 0.5s linear;
+        }
+
+        .box:hover {
+            width: 400px;
+        }
+
+        .box1{
+            width: 200px;
+            height: 200px;
+            background-color: green;
+            transition-property: background-color;
+            transition-duration: 1s;
+            transition-timing-function: linear;
+            transition-delay: 0.5s;
+        }
+
+        .box1:hover{
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <h1>Shorthand vs Individual Properties</h1>
+    <div class="box"></div>
+
+    <br/>
+    <hr width="50%">
+    <br/>
+
+    <div class="box1"></div>
+</body>
+</html>

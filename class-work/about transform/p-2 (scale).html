@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scale</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        h1{
+            text-align: center;
+        }
+
+        p{
+            text-align: center;
+            font-size: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .box {
+            width: 200px;
+            height: 200px;
+            background: red;
+            transform: scale(1.5); 
+            margin: 80px auto;
+        }
+
+        .two{
+            width: 200px;
+            height: 200px;
+            background: blue;
+            transform: scale(2, 1);
+            margin: auto;
+        }    
+        
+        .three{
+            width: 200px;
+            height: 200px;
+            background: green;
+            margin: auto;
+        } 
+    </style>
+</head>
+<body>
+        <h1>Scale</h1>
+        <p>Scales the element by X and Y factors.</p>
+
+        <div class="box">This is box div (scale(1.5) Scales both width and height by 1.5) </div>
+        <br/><br/><br/>
+        <div class="two">This div two (scale(2, 0.5) Scales Width x2, Height x1 )</div>
+        <br/>
+        <div class="three">This is original size of div</div>
+</body>
+</html>

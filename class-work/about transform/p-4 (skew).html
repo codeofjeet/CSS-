@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skew</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        h1{
+            text-align: center;
+        }
+
+        p{
+            text-align: center;
+            font-size: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .box {
+            width: 200px;
+            height: 200px;
+            background: red;
+            transform: skew(30deg, 10deg);
+            margin: 80px auto;
+        }
+
+        .two{
+            width: 200px;
+            height: 200px;
+            background: blue;
+            transform: skewX(10deg);
+            margin: auto;
+        }    
+        
+        .three{
+            width: 200px;
+            height: 200px;
+            background: green;
+            transform: skewY(10deg);
+            margin: auto;
+        } 
+    </style>
+</head>
+<body>
+        <h1>Skew</h1>
+        <p>Tilts the element along the X and/or Y axes.</p>
+
+        <div class="box">This is box div (skew (30deg, 10deg) Tilts 30degre X and Tilts 10degree Y) </div>
+        <br/><br/><br/>
+        <div class="two">This div two (skew 10degre for X )</div>
+        <br/>
+        <div class="three">This is div three (skew 10degre for Y)</div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+.flex-container {
+    display: flex;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+}
+
+.flex-item {
+    background-color: lightblue;
+    padding: 10px;
+    margin: 5px;
+    text-align: center;
+    border: 1px solid #333;
+}
+
+.flex-basis-100 {
+    flex-basis: 100px;
+}
+
+.flex-basis-200 {
+    flex-basis: 200px;
+}
+
+.flex-basis-auto {
+    flex-basis: auto;
+}

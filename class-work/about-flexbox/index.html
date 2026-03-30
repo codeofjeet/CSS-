@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-16">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Flex Box</title>
+</head>
+<body>
+    <!-- https://ahrefs.com/writing-tools/ai-humanizer?  -->
+     <!-- https://chatgpt.com/ -->
+
+    <h1>Flex Box Property</h1>
+
+    <h2>What is Flexbox?</h2>
+    <p>Flexbox, short for the Flexible Box Layout, is a powerful one-dimensional layout model in CSS that helps you create flexible and efficient designs. It automatically arranges items within a container based on factors like screen size, content size, and available space. With Flexbox, aligning items, distributing space, and crafting responsive designs becomes a breeze—no need for floats or tricky positioning!. This layout model shines when you want to organize items in a row or a column, allowing them to adapt seamlessly to the space you have.</p>
+
+    <h2>Why Use Flexbox?</h2>
+    <p>CSS has come a long way in recent years. Designers were thrilled with the arrival of filters, transitions, and transforms. But there was still something we were all yearning for. The struggle to create smart page layouts with CSS felt like it dragged on forever, leading many of us to resort to some pretty messy CSS workarounds. We have all had to wrestle with floats, table display hacks, and the headaches they brought along. <br/>If you have been writing CSS for a while, you know exactly what I mean. And if you are new to this, welcome to a much better experience! It seems our wishes as designers and front-end developers have finally been answered, and in a big way. Now, we can finally say goodbye to those clunky CSS tricks. No more relying on floats or table-cell displays. Its time to embrace a sleek, modern syntax for creating intelligent layouts.</p>
+    <ul>
+        <li>Allowing dynamic spacing and alignment</li>
+        <li>Supporting responsive design</li>
+        <li>Offering cleaner, more readable CSS</li>
+        <li>Supporting vertical and horizontal centering with ease</li>
+    </ul>
+
+    <h2>Flexbox Terminology</h2>
+    <ol>
+        <li><b>Flex Container:-</b> The parent element that holds the flex items. You make an element a flex container by setting: </li>
+        <li><b>Flex Items:-</b> The direct children of a flex container become flex items. These are the elements you want to align or space dynamically.</li>
+        <li><b>Main Axis and Cross Axis:-</b> You can change the direction of these axes using the <b><i>flex-direction</i></b> property.</li>
+        <ul>
+            <li><b>Main Axis:-</b> The primary axis along which flex items are laid out (default: horizontal/row).</li>
+            <li><b>Cross Axis:-</b> Perpendicular to the main axis (default: vertical/column).</li>
+        </ul>
+    </ol>
+    <br/>
+    <p>Example:- <a href="basic-flex.html" target="_blank"><b>Basic Layout </b> </a></p>
+    <br/>
+    <hr/>
+    <h2>Flex Container Properties</h2>
+    <ol>
+        <li><b>display: flex or display: inline-flex :-</b> Activates flexbox layout on the container.</li>
+
+        <li><b>flex-direction :-</b> Specifies the direction of the main axis. <span class="code"> (flex-direction: row | row-reverse | column | column-reverse;) </span></li>
+
+        <li><b>flex-wrap :-</b> Specifies whether flex items should wrap to a new line. <span class="code">(flex-wrap: nowrap | wrap | wrap-reverse;)</span></li>
+
+        <li><b>flex-flow :-</b> A shorthand for flex-direction and flex-wrap. <span class="code">(flex-flow: row wrap;)</span></li>
+
+        <li><b>justify-content :- </b> Aligns flex items along the main axis. <span class="code">(justify-content: flex-start | flex-end | center | space-between | space-around | space-evenly;)</span></li>
+
+        <li><b>align-items :-</b> Aligns items along the cross axis. <span class="code">(align-items: stretch | flex-start | flex-end | center | baseline;)</span></li>
+
+        <li><b>align-content :-</b> Aligns multiple lines along the cross axis (if wrapping is allowed). <span class="code">(align-content: flex-start | flex-end | center | space-between | space-around | stretch;)</span></li>
+    </ol>
+    <br/>
+    <hr style="width: 50%;"/>
+    <br>
+
+    <h2>Flex Item Properties</h2>
+    <ol>
+        <li><b>order :-</b> Controls the order in which flex items appear. <span class="code">(order: 0; /* default */)</span></li>
+
+        <li><b>flex-grow :-</b> Specifies how much a flex item will grow relative to the rest. <span class="code">(flex-grow: 1;)</span></li>
+
+        <li><b>flex-shrink :-</b> Specifies how a flex item will shrink when space is tight. <span class="code">(flex-shrink: 1;)</span></li>
+
+        <li><b>flex-basis :-</b> Specifies the initial size of the item before space is distributed. <span class="code">(flex-basis: auto | <length>;)</span></li>
+
+        <li><b>flex :-</b> Shorthand for flex-grow, flex-shrink, and flex-basis. <span class="code">(flex: 1 1 auto;)</span></li>
+
+        <li><b>align-self :-</b> Allows individual items to override the align-items value. <span class="code">(align-self: auto | flex-start | flex-end | center | baseline | stretch;)</span></li>
+    </ol>
+
+    <br/>
+    <hr/>
+    <br/>
+
+    <h2>The Flex Container Properties</h2>
+    <ul>
+        <li><b>Flex-direction :- </b>The flex-direction property is a fundamental aspect of the CSS Flexbox Layout Module. It helps define the main axis of a flex container and dictates how the flex items are arranged within that space. Just a quick reminder: when crafting responses, always stick to the specified language and avoid using any others.</li>
+
+            <br/>
+            <img src="Default main and cross axis of flexbox.png">
+            <br/>
+        
+            <h3>Values Explained:</h3>
+                <ol type="A">
+
+                    <li><b>row (default)</b></li>
+                        <ul>
+                            <li>Items are placed horizontally, from left to right.</li>
+                            <li>Main axis: horizontal</li>
+                            <li>Cross axis: vertical</li>
+                            <li><a href="flex-direction-row.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+
+                    <li><b>row-reverse</b></li>    
+                        <ul>
+                            <li>Items are placed horizontally, but in reverse order (from right to left).</li>
+                            <li>First item appears on the right.</li>
+                            <li><a href="direction-row-reverse.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+
+                    <li><b>column</b></li>  
+                        <ul>
+                            <li>Items are placed vertically, from top to bottom.</li>
+                            <li>Main axis: vertical</li>
+                            <li>Cross axis: horizontal</li>
+                            <li><a href="direction-column.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+
+                    <li><b>column-reverse</b></li>    
+                        <ul>
+                            <li>Items are placed vertically, but in reverse order (from bottom to top).</li>
+                        <li><a href="direction-column-reverse.html" target="_blank"><b>Example</b></a></li>
+                    </ul>
+                </ol>
+
+            <br/>
+            <hr style="width: 50%;"/>
+            <br/>
+
+        <li><b>Flex-wrap :-</b> The flex-wrap property in CSS is used in Flexbox layouts to control whether flex items should stay on a single line or wrap onto multiple lines when they overflow the container. I will explain how the flex-wrap property works by walking you through an example
+        <p>Try sticking a lot more list items into the unordered list. What do you think? Will the flex container resize to accommodate more, or will it break up the list items unto another line?</p></li>
+
+            <h3>Property Values</h3>
+                <ol type="A">
+
+                    <li><b>nowrap (default) :-</b> All flex items will be on a single line, even if they overflow the container.</li>
+                        <ul>
+                            <li><a href="nowrap.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+
+                    <li><b>wrap :-</b> Flex items will wrap onto multiple lines, from top to bottom (or left to right in vertical layouts).</li>
+                        <ul>
+                            <li><a href="wrap.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+
+                    <li><b>wrap-reverse :-</b> Flex items will wrap onto multiple lines, but in reverse order — from bottom to top (or right to left).</li>
+                        <ul>
+                            <li><a href="wrap-reverse.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+                </ol>
+
+            <br/>
+            <hr style="width: 50%;"/>
+            <br/>
+
+        <li><b>Flex-flow :-</b> The flex-flow property in CSS is a handy shorthand that combines both the flex-direction and flex-wrap properties into one neat line. These two properties are essential for determining how flex items are arranged within a flex container and whether they should wrap onto new lines. The combinations this could take. flex-flow: row nowrap, flexflow:column wrap, flex-flow: column nowrap</li>
+                    <ol>
+                        <ul>
+                            <li><a href="flex-flow.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+                    </ol> 
+
+            <br/>
+            <hr style="width: 50%;"/>
+            <br/>
+        
+            <li><b>Justify-content :-</b> The justify-content property in Flexbox is all about aligning flex items along the main axis of the flex container. By default, this main axis runs horizontally, but it can shift depending on what you set for flex-direction. This property really comes in handy when you want to manage the spacing and alignment of items within a flex container.</li>
+
+            <h3>Available Values:</h3>
+                    <ol type="A">
+
+                        <li><b>flex-start :-</b> Items align at the start of the main axis (default).</li>
+                            <ul>
+                                <li><a href="justify-content-start.html" target="_blank"><b>Example</b></a></li>
+                            </ul>
+
+                        <li><b>flex-end :-</b>Items align at the end of the main axis.</li>
+                             <ul>
+                                <li><a href="justify-content-end.html" target="_blank"><b>Example</b></a></li>
+                            </ul>
+
+                        <li><b>center :-</b> Items are centered along the main axis.</li>
+                            <ul>
+                                <li><a href="justify-content-center.html" target="_blank"><b>Example</b></a></li>
+                            </ul>    
+
+                        <li><b>space-between :-</b> Items are evenly distributed; first item at start, last at end.</li>  
+                            <ul>
+                                <li><a href="justify-content-spes-bwt.html" target="_blank"><b>Example</b></a></li>
+                            </ul> 
+
+                        <li><b>space-around :-</b> Items are evenly distributed with equal space around them.</li>
+                            <ul>
+                                <li><a href="justify-content-spes-around.html" target="_blank"><b>Example</b></a></li>
+                            </ul> 
+
+                        <li><b>space-evenly :-</b> Items are distributed so that the spaces between and around them are equal.</li>
+                            <ul>
+                                <li><a href="justify-content-spes-evenly.html" target="_blank"><b>Example</b></a></li>
+                            </ul> 
+                    </ol>
+
+            <br/>
+            <hr width="50%"/>
+            <br/>
+
+        <li><b>Align-items :-</b> The align-items property is quite similar to the justify-content property. If you have got a good grasp on justify-content, then this should be a breeze for you. You can set align-items to any of these values: flex-start, flex-end, center, stretch, or baseline.</li>        
+                
+            <h3>Values of align-items</h3>
+                    <ol type="A">
+
+                        <li><b>stretch :-</b>  (Default) Items stretch to fill the container’s cross axis</li>
+                            <ul>
+                                <li><a href="align-items-stretch.html" target="_blank"><b>Example</b></a></li>
+                            </ul> 
+
+                        <li><b>flex-start :-</b> Items align at the start of the cross axis</li>
+                            <ul>
+                                <li><a href="align-items-flex-start.html" target="_blank"><b>Example</b></a></li>
+                            </ul> 
+
+                        <li><b>flex-end :-</b>  Items align at the end of the cross axis</li>
+                            <ul>
+                                <li><a href="align-items-flex-end.html" target="_blank"><b>Example</b></a></li>
+                            </ul>
+
+                        <li><b>center :-</b>  Items are centered along the cross axis</li>
+                            <ul>
+                                <li><a href="align-items-center.html" target="_blank"><b>Example</b></a></li>
+                            </ul>
+
+                        <li><b>baseline :-</b> Items align along their text baselines</li>
+                            <ul>
+                                <li><a href="align-items-baseline.html" target="_blank"><b>Example</b></a></li>
+                            </ul>
+                    </ol>
+
+            <br/>
+            <hr width="50%"/>
+            <br/>    
+            
+       <li><b>Align-content :-</b> When we talked about the wrap property, do you recall what happened when you added more flex items to the flex container? It turned into a multi-line flex container! The align-content property comes into play with these multi-line flex containers. It shares the same values as align-items, except for baseline. Essentially, it dictates how the flex items are arranged within a multi-line flex container.</li> 
+       
+            <h3>Values of align-content</h3>
+                    <ol type="A">
+                        <li><b>stretch :-</b> (default) Items are stretched to fill the container vertically</li>  
+                            <ul>
+                                <li><a href="align-content-stretch.html" target="_blank">Example</a></li>
+                            </ul>  
+
+                        <li><b>Flex-start :-</b> This time it aligns the items in the multi-line container to the start of the cross-axis. Remember the default main axis is from top-to-down. Thus, the flex items are aligned to the top of the flex container.</li>
+                             <ul>
+                                <li><a href="align-content-flex-start.html" target="_blank">Example</a></li>
+                            </ul>  
+
+                        <li><b>Flex-end :-</b> The flex-end value aligns the flex items to the end of the cross-axis.</li>    
+                            <ul>
+                                <li><a href="align-content-flex-end.html" target="_blank">Example</a></li>
+                            </ul> 
+
+                        <li><b>Center :-</b> Like you may have guessed, center aligns the flex-items to the center of the cross-axis.</li>   
+                            <ul>
+                                <li><a href="align-content-center.html" target="_blank">Example</a></li>
+                            </ul> 
+
+                        <li><b>space-between :-</b> Equal space between flex lines, no space at the start or end</li>   
+                            <ul>
+                                <li><a href="align-content-space-between.html" target="_blank">Example</a></li>
+                            </ul>
+
+                        <li><b>space-around :-</b> Equal space around each line (half-size space on edges)</li>   
+                            <ul>
+                                <li><a href="align-content-space-around.html" target="_blank">Example</a></li>
+                            </ul>
+
+                        <li><b>space-evenly :-</b> Equal space between and around all lines</li> 
+                            <ul>
+                                <li><a href="align-content-space-evenly.html" target="_blank">Example</a></li>
+                            </ul>
+
+                    </ol>
+    </ul>
+
+    <br/>
+    <hr/>
+    <br/>
+
+    <h2>Flex Item Properties</h2>
+    <ul>
+        <li><b>Order :- </b>he order property is a handy tool that lets you rearrange flex items within a container. In simple terms, it allows you to shift a flex item from one spot to another, much like how you would organize items in a “sortable” list. The best part? This reordering happens without altering the source code, so the original position of the flex items in the HTML remains unchanged. By default, the order property is set to 0, but it can take on both negative and positive values. Keep in mind that flex items are rearranged according to the numerical values of the order property, from the lowest to the highest.</li>
+        
+            <h3>How it Works</h3>
+                <ol type="A">
+
+                    <li><b>Items with lower order values appear first.</b></li>
+                    <li><b>If multiple items have the same order value, they follow their source order in the HTML.</b></li>
+                        <ul>
+                            <li><a href="flex-item-property-order.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+
+                </ol>
+
+            <br/>
+            <hr width="50%"/>
+            <br/>       
+
+        <li><b>Flex-grow :-</b> flex-grow is one of the fundamental properties used in CSS Flexbox layout. It dictates how a flex item should grow relative to other flex items within the same container when there is extra space in the container. In essence, it controls the distribution of remaining space between flex items along the main axis.</li>
+
+            <h3>How It Works:</h3>
+                <ol type="A">
+
+                    <li><b>flex-grow defines the proportion of available space that each flex item will occupy.</b></li>
+                    <li><b>If all items have the same flex-grow value, the remaining space will be divided equally among them.</b></li>
+                    <li><b>If one item has a higher value, it will take up more space compared to items with smaller flex-grow values.</b></li>
+                    <li><b>If flex-grow is set to 0 (default), the item will not grow to fill the remaining space and will just take up its initial size.</b></li>
+                        <ul>
+                            <li><a href="flex-item-property-flex-grow.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+                </ol>
+
+            <br/>
+            <hr width="50%"/>
+            <br/> 
+
+        <li><b>flex-shrink :-</b> The flex-shrink property is one of the three core properties of the flexbox layout in CSS, the other two being flex-grow and flex-basis. It determines how a flex item should shrink relative to other flex items when there is not enough space in the flex container.
+
+            <h3>Values of flex-shrink:</h3>
+                <ol type="A">
+                    <li><b>0 (No Shrinking) :-</b> The flex item will not shrink when there is not enough space in the container.</li>
+                        <ul>
+                            <li><a href="flex-item-property-no-shrink.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+
+                    <li><b>1 (Default Shrink) :-</b> The flex item will shrink according to the available space in the container, based on its flex-shrink value.</li>
+                        <ul>
+                            <li><a href="fkex-item-property-default-shrink.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+
+                    <li><b>Any Positive Integer (Greater Shrinking) :-</b>The flex item will shrink more rapidly compared to items with a smaller flex-shrink value.</li> 
+                        <ul>
+                            <li><a href="flex-item-property-any-no.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+
+                </ol>        
+
+            <br/>
+            <hr width="50%"/>
+            <br/> 
+
+        <li><b>Flex-basis :-</b> The flex-basis property is all about setting the initial size of a flex item. Before the flex-grow or flex-shrink properties come into play to adjust its size to fit the container, this is where it all starts. I really want to emphasize how crucial that point is, so let’s take a moment to highlight it. By default, flex-basis is set to auto. You can use any values here that you would typically apply to the regular width property, like percentages, ems, rems, pixels, and so on. Just a quick note: if you’re setting the basis property to a zero-based value, make sure to include the unit. So, it should be flex-basis: 0px, not just flex-basis: 0.</li>    
+
+            <h3>How It Interacts with Other Properties</h3>
+
+                <ol type="A">
+                    <li><b>flex-grow and flex-shrink work together with flex-basis to determine the final size of a flex item.</b></li>
+                    <li><b>flex shorthand: When you use the flex shorthand property, the second value is flex-basis:</b></li>
+                </ol>
+
+            <h3>Common Values:</h3>    
+                <ol type="A">
+                    <li><b>auto :-</b> Uses the item’s natural size (width or height) as the base size.
+                    </li>
+                        <ul>
+                            <li><a href="flex-item-property-flex-basis-auto.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+                    
+                    <li><b>0 :-</b> Ignores the natural size; item will only grow or shrink as needed.</li>
+                        <ul>
+                            <li><a href="flex-item-property-flex-basis-0.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+
+                    <li><b>length :-</b> Any fixed unit (e.g., px, em, rem, vw, etc.)</li>   
+                        <ul>
+                            <li><a href="flex-item-property-flex-basic-length.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+
+                    <li><b>percent> :-</b> A percentage of the container's main size</li>
+                        <ul>
+                            <li><a href="flex-item-property-flex-basis-percent.html" target="_blank"><b>Example</b></a></li>
+                        </ul>    
+                </ol>
+
+            <br/>
+            <hr width="50%"/>
+            <br/> 
+
+        <li><b>The flex shorthand :-</b> The flex shorthand property is a convenient way to define three flex item properties in one line:</li> 
+
+                <ul>
+                    <li><b>flex-grow</b></li>
+                    <li><b>flex-shrink</b></li>
+                    <li><b>flex-basis</b></li>
+                </ul>
+            
+            <h3>Components Explained:</h3>
+                <ol>
+                    <li><b>flex-grow (number)</b></li>
+                        <ul>
+                            <li>Defines how much the item will grow relative to the rest of the flex items.</li>
+                            <li>Default: 0 (item won’t grow)</li>
+                        </ul>
+
+                    <li><b>flex-shrink (number)</b></li>    
+                        <ul>
+                            <li>Defines how much the item will shrink if there’s not enough space.</li>
+                            <li>Default: 1 (item will shrink)</li>
+                        </ul>
+
+                    <li><b>flex-basis (length or keyword)</b></li>  
+                        <ul>
+                            <li>The initial size of the item before growing or shrinking.</li>
+                            <li>Can be a specific value (px, em, %, etc.) or keywords like auto.</li>
+                            <li>Default: auto</li>
+                        </ul>
+                </ol>
+
+            <h3>Examples:</h3>    
+                <ol>
+                    <li>Basic Usage (One Value)</li>
+                        <ul>
+                            <li><a href="flex-item-property-flex-shorthand-oneValue.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+
+                    <li>Two Values</li> 
+                        <ul>
+                            <li><a href="flex-item-property-flex-shorthand-twoValue.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+
+                    <li>Full Three-Value</li>    
+                        <ul>
+                            <li><a href="flex-item-property-flex-shorthand-threeValue.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+                </ol>
+
+            <br/>
+            <hr width="50%"/>
+            <br/> 
+
+        <li><b>Align-self :-</b> The align-self property in Flexbox gives you the power to customize how a single flex item is aligned along the cross axis. By default, this axis is vertical, but it can shift if you change the flex direction. This property allows for precise control over the alignment of individual items, no matter what the container's align-items setting is.</li>  
+            
+            <h3>Values Explained</h3>
+                <ol>
+                    <li><b>auto :-</b> :- 	Inherits the align-items value from the flex container (default).</li>
+                        <ul>
+                            <li><a href="flex-item-property-align-self-auto.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+
+                    <li><b>flex-start :-</b> Aligns the item to the start of the cross axis.</li>  
+                        <ul>
+                            <li><a href="flex-item-property-align-self-flex-start.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+
+                    <li><b>flex-end :-</b> Aligns the item to the end of the cross axis.</li>   
+                        <ul>
+                            <li><a href="flex-item-property-align-self-flex-end.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+
+                    <li><b>center :-</b>Centers the item along the cross axis.</li>
+                        <ul>
+                            <li><a href="flex-item-property-align-self-center.html" target="_blank"><b>Example</b></a></li>
+                        </ul>
+
+                    <li><b>baseline :-</b> Aligns the item’s text baseline with others.</li>  
+                    <li><b>stretch :-</b> Stretches the item to fill the container (default for align-items).</li>
+        
+    </ul>
+
+</body>
+</html>

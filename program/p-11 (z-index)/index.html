@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Z-Index Property</title>
+</head>
+<body>
+    <h1>What is Z-Index</h1>
+    <p>The z-index property is all about determining the stack order of elements on a webpage. Essentially, if one element has a higher stack order, it will sit in front of another element with a lower stack order.</p>
+
+    <p>Just a heads up: z-index only applies to elements that are positioned (like those with position: absolute, position: relative, position: fixed, or position: sticky) and to flex items (which are the direct children of elements set to display: flex).</p>
+    
+    <p>Also, keep in mind that if two positioned elements overlap and you haven't set a z-index, the one that appears last in your HTML will be the one that shows up on top.</p>
+    
+    <div class="box1">Box-1</div>
+    <div class="box2">Box-2</div>
+
+    <div class="divClass box3">Box-3</div>
+    <div class="divClass box4">Box-4</div>
+
+    <div class="divClass box5">Box-5</div>
+    <div class="divClass box6">Box-6</div>
+
+    <div class="parent">
+        <div class="child1"></div>
+        <div class="child2"></div>
+    </div>
+</body>
+</html>

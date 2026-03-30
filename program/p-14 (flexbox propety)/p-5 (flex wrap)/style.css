@@ -1,0 +1,71 @@
+.maindiv{
+    width: 1000px;
+    height: 400px;
+    border: 2px solid black;
+    background-color: azure;
+    display: flex;
+    flex-wrap: nowrap;
+    margin: auto;
+}
+
+.divOne{
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    border: 1px solid black;
+}
+
+.divTwo{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    border: 1px solid black;
+}
+
+.divThree{
+    width: 200px;
+    height: 200px;
+    background-color: green;
+    border: 1px solid black;
+}
+
+.divFour{
+    width: 200px;
+    height: 200px;
+    background-color:aqua;
+    border: 1px solid black;
+}
+
+.divFive{
+    width: 200px;
+    height: 200px;
+    background-color:blueviolet;
+    border: 1px solid black;
+}
+
+.divSix{
+    width: 200px;
+    height: 200px;
+    background-color:chocolate;
+    border: 1px solid black;
+}
+
+.maindiv1{
+    width: 1000px;
+    height: auto;
+    border: 2px solid black;
+    background-color: azure;
+    display: flex;
+    flex-wrap:wrap;
+    margin: auto;   
+}
+
+.maindiv2{
+    width: 1000px;
+    height: auto;
+    border: 2px solid black;
+    background-color: azure;
+    display: flex;
+    flex-wrap:wrap-reverse;
+    margin: auto;   
+}

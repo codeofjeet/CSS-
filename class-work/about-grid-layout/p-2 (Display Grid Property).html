@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Grid Property</title>
+
+    <style>
+        h1, h3{
+            text-align: center;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: auto auto auto;
+            background-color:blueviolet;
+            padding: 10px;
+            margin: 25px auto;
+        }
+
+        .container > div {
+            background-color:brown;
+            border: 1px solid black;
+            padding: 10px;
+            font-size: 30px;
+            text-align: center;
+        }
+
+        .container1 {
+            display: inline-grid;
+            grid-template-columns: auto auto auto;
+            background-color:blueviolet;
+            padding: 10px;
+            margin: 25px auto;
+        }
+
+        .container1 > div {
+            background-color:brown;
+            border: 1px solid black;
+            padding: 10px;
+            font-size: 30px;
+            text-align: center;
+        }
+
+    </style>
+
+</head>
+<body>
+    <h1>Display Grid Property</h1>
+    
+    <h3>display: grid</h3>
+    <div class="container">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+    </div>
+
+    <br/>
+    <hr width="50%" />
+    <br/>
+
+    <h3>display: inline-grid</h3>
+    <div class="container1">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+    </div>
+
+</body>
+</html>

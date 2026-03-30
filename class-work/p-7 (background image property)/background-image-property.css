@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#h1{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.container{
+    width: 80%;
+    height: auto;
+    background-color:cadetblue ;
+    border: 1px solid black;
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+}
+
+.container div{
+    width: 200px;
+    height: 200px;
+    border: 1px solid blue;
+    margin: 30px 0px 25px 55px;
+}
+
+#a1{
+    background-image: url(./image/pic1.jpg);
+}
+
+#a2{
+    background-color: antiquewhite;
+    background-image: url(./image/pic2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#a3{
+    background-image: url(./image/pic3.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+#a4{
+    background-image: url(./image/pic4.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+#a5{
+    background-image: url(./image/pic5.jpg);
+    background-repeat:repeat-x;
+    background-size: 100px;
+}
+
+#a6{
+    background-image: url(./image/pic6.jpg);
+    background-repeat:repeat-y;
+    background-size: 100px;
+}
+
+#a7{
+    background:  green url(./image/pic7.jpg) no-repeat top right;
+    background-size: 150px;
+}
+
+#a8{
+     background: 
+   /* linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0) 59%, rgba(0, 0, 0, 0.65) 100%), */
+   linear-gradient(to bottom, rgba(245, 246, 252, 0.52), rgba(117, 19, 93, 0.73)),url(./image/pic8.jpg) no-repeat;
+   background-size: cover;
+   background-position: center;
+}
+

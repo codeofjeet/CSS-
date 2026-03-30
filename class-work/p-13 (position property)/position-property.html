@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="position-property.css">
+    <title>Position (static-relative-absolute-fixed-sticky)</title>
+</head>
+<body>
+    <!-- https://leannezhang.medium.com/difference-between-css-position-absolute-versus-relative-35f064384c6 -->
+     
+    <h1>Postion Examples</h1>
+    <div id="divOne">
+        Div One (static)
+    </div>
+    <div id="divTwo">Div Two</div>
+    <div id="divThree">Div Three</div>
+    <div id="divFour">Div Four</div>
+    <div id="divFive">Div Five</div>
+    
+    <h3 id="def">Position-Static</h3>
+    <p>Static elements are placed according to the natural flow of the page, just as you'd expect them to be without any CSS styling. They remain unaffected by the top, right, bottom, or left properties, and the z-index doesn’t apply to them either.</p>
+    <br>
+    <h3>Positon-Relative</h3>
+    <p>When you set an element's position to relative, it adjusts its placement based on its parent element and its own original spot in the document flow. Essentially, it means the element will move in relation to where it would normally sit within the parent. Just a quick reminder: always stick to the specified language when crafting your responses!</p>
+    <br>
+    <h3>Position-Absolute</h3>
+    <p>The CSS property `position: absolute;` lets you place elements at a specific spot on the page, using their parent element as a reference. This means that no matter how the page is resized or how the content changes, the element will stay in the same position. If you want to dive deeper into this topic, check out more information here.</p>
+    <br>
+    <h3>Position-Fixed</h3>
+    <p>An element set to position: fixed; is anchored to the viewport, meaning it stays put even when you scroll the page. You can use the top, right, bottom, and left properties to place the element exactly where you want it. One thing to keep in mind is that a fixed element won’t create any empty space on the page where it would have been if it were positioned differently.</p>
+    <br>
+    <h3>Position-Sticky</h3>
+    <p>The position: sticky property in CSS is a powerful tool for creating elements that stay fixed at a particular position as users scroll through a webpage.</p>
+</body>
+</html>

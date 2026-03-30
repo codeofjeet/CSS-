@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.image{
+    width: 100%;
+    height: 650px;
+    background: linear-gradient(to right, rgba(30, 30, 31, 0.63), rgba(31, 30, 31, 0.438)), url(image/hero-bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+}
+
+.topbar{
+    width: 100%;
+    height: auto;
+    position: relative;
+    top: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.topbar button{
+    padding: 10px;
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 5px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.logo{
+    width: 4%;
+    border: 2px solid white;
+    border-radius: 5px;
+}
+.navbar{
+    width: 45%;
+    height: 40px;
+    background-color: rgba(211, 211, 211, 0.479);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 5px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navbar ul {
+    display: flex;
+    justify-content: center;
+}
+.navbar li {
+    list-style-type: none;
+    padding: 10px;
+}
+.navbar a{
+    text-decoration: none;
+    color: white;
+    transition: color 0.8s linear;
+}
+.navbar a:hover{
+    color: yellow;
+}
+.content{
+    width: 50%;
+    height: auto;
+    margin: auto;
+    position: relative;
+    top: 250px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.content h1{
+    font-size: 45px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+.content p{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    padding-top: 15px;
+}
+
+.content #b1{
+    padding: 10px 25px;
+    background-color: red;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    border: 1px solid red;
+    border-radius: 5px;
+    margin-top: 25px;
+}
+
+.content #b2{
+    padding: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 18px;
+    background-color: transparent;
+    border: none;
+    padding-top: 35px;
+}

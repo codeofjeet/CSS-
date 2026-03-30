@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    *{
+        font-size: 20px;
+    }
+    .box {
+      width: 200px;
+      height: 200px;
+      background-color: blue;
+      transition: background-color 0.5s ease;
+    }
+
+    .box:hover {
+      background-color: red;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box"></div>
+
+<p>syntax:- <b>transition: [property] [duration] [timing-function] [delay];</b></p>
+<br/>
+<table  border="2px" width="50%" align="center" style="border-collapse: collapse; width: 60%; background-color: azure; text-align: center;" cellpadding="10px">
+    <tr>
+        <th>Parameter</th>
+        <th>Description</th>
+    </tr>
+
+    <tr>
+        <td>property</td>
+        <td>The CSS property you want to animate (e.g., background-color, width)</td>
+    </tr>
+
+    <tr>
+        <td>duration</td>
+        <td>Time it takes for the transition to complete (e.g., 0.5s, 2s)</td>
+    </tr>
+
+    <tr>
+        <td>timing-function	(Optional)</td>
+        <td>The speed curve of the transition (e.g., ease, linear)</td>
+    </tr>
+
+    <tr>
+        <td>delay</td>
+        <td>(Optional) The delay before the transition starts (e.g., 0s, 1s)</td>
+    </tr>
+</table>
+
+<br/>
+
+<p><b>Common Timing Functions</b></p>
+<br/>
+<table  border="2px" width="50%" align="center" style="border-collapse: collapse; width: 60%; background-color: azure; text-align: center;" cellpadding="10px">
+    <tr>
+        <th>Timing Function</th>
+        <th>Description</th>
+    </tr>
+
+    <tr>
+        <td>linear</td>
+        <td>Constant speed from start to finish</td>
+    </tr>
+
+    <tr>
+        <td>ease</td>
+        <td>Starts slow, speeds up, then slows down (default)</td>
+    </tr>
+
+    <tr>
+        <td>ease-in</td>
+        <td>Starts slow and speeds up</td>
+    </tr>
+
+    <tr>
+        <td>ease-out</td>
+        <td>Starts fast and slows down</td>
+    </tr>
+
+    <tr>
+        <td>ease-in-out</td>
+        <td>Starts and ends slowly</td>
+    </tr>
+
+    <tr>
+        <td>cubic-bezier</td>
+        <td>Custom timing using a cubic Bézier curve</td>
+    </tr>
+</table>
+
+ 
+	
+
+</body>
+</html>

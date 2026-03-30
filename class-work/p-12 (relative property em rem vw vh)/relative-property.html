@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="relative-property.css">
+    <title>Relative Property</title>
+</head>
+<body>
+    <h1>Relative Property</h1>
+    % em, rem-root font size, vh-1% viewport height, vw-1% viewport width
+    <div class="divOne">
+        div one
+        <div class="divTwo">
+            div two
+            <p>width and height of div two is 50% of div one</p>
+        </div>
+    </div>
+
+    <div class="divOne">
+        font size is 20px
+        <div class="divThree">
+            font size of 2em
+        </div>
+    </div>
+
+    <div class="divOne">
+        font size is 20px
+        <div class="divFour">
+            font size of 2rem
+        </div>
+    </div>
+
+    <div class="divFive">
+        height of this div is 25vh (viewport height)
+    </div>
+
+    <div class="divSix">
+        width of this div is 30vw (viewport width)
+    </div>
+</body>
+</html>

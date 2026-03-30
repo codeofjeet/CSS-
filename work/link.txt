@@ -1,0 +1,43 @@
+css menu effect
+https://codehalweb.com/responsive-glassmorphism-navbar-html-css-js/
+https://codepen.io/rahulp7529/pen/vYvdLqy 
+https://css.glass/
+https://freefrontend.com/css-glassmorphism/ 
+------------
+image effect
+https://fooplugins.com/thumbnail-hover-effect/
+-------------
+boxshadow
+https://getcssscan.com/css-box-shadow-examples
+------------
+css full course
+https://www.youtube.com/watch?v=B9FvD1L2hAQ&list=PLjVLYmrlmjGcotVRgbduK05oOMnt-9r8H	(full watched)current
+https://www.youtube.com/watch?v=mg8-tExevhI&list=PLjVLYmrlmjGcotVRgbduK05oOMnt-9r8H&index=3	(button effect on hover)
+
+https://www.youtube.com/watch?v=C85CSanRhQU&list=PLjVLYmrlmjGcotVRgbduK05oOMnt-9r8H&index=4	(create lazy load using javascript)
+
+https://www.youtube.com/watch?v=gfjNx4FiQQE&list=PLjVLYmrlmjGcotVRgbduK05oOMnt-9r8H&index=2		(Build Your Own Live CODE EDITOR using HTML, CSS, and JavaScript)
+
+https://www.youtube.com/watch?v=30YNd5fEGMo 	(all css effect vedio)
+
+https://www.youtube.com/watch?v=EzhE02f657o&list=PLjVLYmrlmjGcotVRgbduK05oOMnt-9r8H&index=5	(How to Make Login Form (Multi-Step) )
+
+https://www.youtube.com/watch?v=R_fOVXXPLOc&list=PLjVLYmrlmjGcotVRgbduK05oOMnt-9r8H&index=6	(TRY NEW CSS EFFECTS!! Build an Expanding Image Gallery)
+
+https://www.youtube.com/watch?v=Xd8NGL0gpHE&list=PLjVLYmrlmjGcotVRgbduK05oOMnt-9r8H&index=7		(3D Text Animation Effect Using CSS in Website)
+
+----------------
+flex property
+https://www.tutorialspoint.com/css/css_flexbox.htm
+https://www.geeksforgeeks.org/introduction-to-css-flexbox/?ref=lbp
+https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+---------------
+flex display
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout/Aligning_items_in_a_flex_container
+--------------------------------
+seletors in css
+https://www.w3schools.com/css/css_selectors.asp
+https://www.geeksforgeeks.org/css/css-selectors/
+https://www.programiz.com/css/selectors
+https://www.geekster.in/articles/css-selectors/
+https://www.tutorialspoint.com/css/css_selectors.htm

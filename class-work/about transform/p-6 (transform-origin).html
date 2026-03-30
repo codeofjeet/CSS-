@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transform-origin</title>
+    <style>
+        h1{
+            text-align: center;
+        }
+
+        p{
+            text-align: center;
+            font-size: 20px;
+        }
+
+        div{
+            height: 200px;
+            width: 200px;
+            margin: auto;
+        }
+
+        .one{
+            background-color: green;
+            transform: rotate(45deg);
+            transform-origin: top left;
+        }
+
+        .two{
+            background-color: red;
+            transform: rotate(45deg);
+            transform-origin: 40% 40%;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>transform-origin</h1>
+    <p>This property sets the origin point from which the transform is applied.</p>
+
+    <div class="one"></div>
+    <br/><br>
+    <div class="two"></div>
+
+</body>
+</html>

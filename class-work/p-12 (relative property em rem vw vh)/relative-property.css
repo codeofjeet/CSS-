@@ -1,0 +1,48 @@
+.divOne{
+    width: 400px;
+    height: 400px;
+    background-color: green;
+    font-size: 20px;
+    margin-top: 20px;
+    color: white;
+}
+
+.divTwo{
+    width: 50%;
+    height: 50%;
+    background-color: yellow;
+    color: black;
+    margin: auto;
+}
+
+.divThree{
+    /*width: 50%; */
+    height: 50%;
+    background-color: blue;
+    color: white;
+    font-size: 2em;   
+    width: 5em ;
+    margin: auto;
+}
+
+.divFour{
+    width: 10rem;
+    height: 50%;
+    background-color: red;
+    font-size: 2rem;
+    margin: auto;
+}
+
+.divFive{
+    width: 400px;
+    height: 25vh;
+    background-color: brown;
+    margin-top: 10px;
+}
+
+.divSix{
+    width: 30vw;
+    height: 400px;
+    background-color:chartreuse;
+    margin-top: 10px;
+}

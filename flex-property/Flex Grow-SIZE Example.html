@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .flex-container {
+            display: flex;
+            margin-bottom: 20px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+        }
+
+        .flex-item {
+            background-color: lightblue;
+            padding: 10px;
+            margin: 5px;
+            text-align: center;
+            border: 1px solid #333;
+        }
+
+        .flex-grow-1 {
+            flex-grow: 1;
+        }
+
+        .flex-grow-2 {
+            flex-grow: 2;
+        }
+
+        .flex-grow-3 {
+            flex-grow: 3;
+        }
+    </style>
+</head>
+<body>
+    <h1>Flex Grow Example</h1>
+    <div class="flex-container">
+        <div class="flex-item flex-grow-1">1</div>
+        <div class="flex-item flex-grow-2">2</div>
+        <div class="flex-item flex-grow-3">3</div>
+    </div>
+    <h3>`flex-grow` Property Values</h3>
+        <p>The first item with flex-grow: 1 will grow to take up 1 part of the available space.</p>
+        <p>The second item with flex-grow: 2 will grow to take up 2 parts of the available space.</p>
+        <p>The third item with flex-grow: 3 will grow to take up 3 parts of the available space.</p>
+        <p>Total space is divided into 6 equal parts. First item will take 1 part, second item will take 2 part and third item will take 3 part.</p>
+</body>
+</html>

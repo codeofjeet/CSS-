@@ -1,0 +1,29 @@
+h1{
+    text-align: center;
+    color: darkblue;
+}
+
+p{
+    font-size: 20px;
+}
+
+div{
+    border: 1px solid blue;
+}
+
+ul {
+    display: flex; 
+    list-style-type: none;
+}
+
+#one li {
+flex: auto; /*remember this is same as flex: 1 1 auto;*/
+border: 2px solid red;
+margin: 5px;
+}
+
+#two li {
+flex: 1 ; /*same as flex: 1 1 0*/ 
+border: 2px solid red;
+margin: 5px;
+}

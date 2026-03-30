@@ -1,0 +1,21 @@
+body 
+{
+    background-color: powderblue;
+    color: coral;
+    font-size: 20px;
+    font-family: georgia;
+}
+
+h1 {
+    color: blue;
+    font-family: helvetica;
+    font-size: 40px;
+}
+
+p {
+    color: darkorange;
+    border: 2px solid brown;
+    padding: 10px;
+    margin: 20px;
+    font-family: arial;
+}

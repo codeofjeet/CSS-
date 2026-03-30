@@ -1,0 +1,190 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    background-color: black;
+    position: absolute;
+}
+
+.topbar-1{
+    width: 100%;
+    height: 50px;
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.topbar-1 .topbar-add{
+    width: 37%;
+    height: 100%;
+    display: flex;
+}
+
+.topbar-1 .topbar-time{
+    width: 37%;
+    height: 100%;
+    display: flex;
+}
+
+.topbar-add .address{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: white;
+    border-right: 1px solid gray;
+    justify-content: center;
+}
+
+#textadd{
+    width: 85%;
+    height: auto;
+}
+
+#picadd{
+    width: 15%;
+    height: auto;
+}
+
+.topbar-add .email{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: white;
+}
+
+#picemail{
+    width: 19%;
+    height: auto;
+    margin-left: 15px;
+}
+
+#textemail{
+    width: 81%;
+    height: auto;
+}
+
+.topbar-time .time{
+    width: 48%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: white;
+    border-right: 1px solid gray;
+}
+
+.topbar-time .social{
+    width: 30%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-left: 10px;
+}
+.social div{
+    width: 24%;
+    height: auto;
+}
+
+#pictime{
+    width: 19%;
+    height: auto;
+}
+
+#texttime{
+    width: 81;
+    height: auto;
+}
+
+.topbar-2{
+    width: 100%;
+    height:100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: sticky;
+    top: 0;
+    background-color:darkred;
+    z-index: 2;
+}
+
+.topbar-2 .cmplogo-menu{
+    width: 45%;
+    height: 50px;
+    background-color: gray;
+}
+
+.topbar-2 .find-mob{
+    width: 30%;
+    height: 50px;
+    background-color: gray;
+}
+
+.header-img{
+    width: 100%;
+    height: 600px;
+    background-image: url(image/header-pic.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.course-category{
+    width: 100%;
+    height: 350px;
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(248, 248, 248)
+}
+
+.course-category div{
+    width: 22%;
+    height: 95%;
+    border-radius: 2%;
+    background-color: brown;
+    position: relative;
+    top: -30px;
+}
+
+#programming{
+    margin-left: 35px;
+}
+
+#roadmap{
+    margin-right: 35px;
+}
+
+.aboutus{
+    width: 100%;
+    height: 500px;
+    background-color: rgb(248, 248, 248);
+    margin-top: 80px;
+    display: flex;
+}
+
+.aboutus .biglogo{
+    width: 45%;
+    height: 90%;
+}
+
+.aboutus .about-text{
+    width: 55%;
+    height: 100%;
+}
+
+.popular-lang{
+    width: 100%;
+    height: 600px;
+    background-color: burlywood;
+    margin-top: 80px;
+}

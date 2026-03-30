@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Align Content Example</title>
+    <style>
+        .flex-container {
+            display: flex;
+            flex-wrap: wrap;
+            height: 200px;
+            margin-bottom: 20px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+        }
+
+        .flex-item {
+            background-color: lightblue;
+            padding: 10px;
+            margin: 5px;
+            text-align: center;
+            border: 1px solid #333;
+            width: 100px;
+        }
+
+        .align-start {
+            align-content: flex-start;
+        }
+
+        .align-end {
+            align-content: flex-end;
+        }
+
+        .align-center {
+            align-content: center;
+        }
+
+        .align-space-between {
+            align-content: space-between;
+        }
+
+        .align-space-around {
+            align-content: space-around;
+        }
+
+        .align-stretch {
+            align-content: stretch;
+        }
+    </style>
+</head>
+<body>
+    <h1>Align Content Example</h1>
+    <h3>align-content: flex-start</h3>
+    <div class="flex-container align-start">
+        <div class="flex-item">1</div>
+        <div class="flex-item">2</div>
+        <div class="flex-item">3</div>
+        <div class="flex-item">4</div>
+        <div class="flex-item">5</div>
+        <div class="flex-item">6</div>
+    </div>
+
+    <h3>align-content: flex-end</h3>
+    <div class="flex-container align-end">
+        <div class="flex-item">1</div>
+        <div class="flex-item">2</div>
+        <div class="flex-item">3</div>
+        <div class="flex-item">4</div>
+        <div class="flex-item">5</div>
+        <div class="flex-item">6</div>
+    </div>
+
+    <h3>align-content: center</h3>
+    <div class="flex-container align-center">
+        <div class="flex-item">1</div>
+        <div class="flex-item">2</div>
+        <div class="flex-item">3</div>
+        <div class="flex-item">4</div>
+        <div class="flex-item">5</div>
+        <div class="flex-item">6</div>
+    </div>
+
+    <h3>align-content: space-between</h3>
+    <div class="flex-container align-space-between">
+        <div class="flex-item">1</div>
+        <div class="flex-item">2</div>
+        <div class="flex-item">3</div>
+        <div class="flex-item">4</div>
+        <div class="flex-item">5</div>
+        <div class="flex-item">6</div>
+    </div>
+
+    <h3>align-content: space-around</h3>
+    <div class="flex-container align-space-around">
+        <div class="flex-item">1</div>
+        <div class="flex-item">2</div>
+        <div class="flex-item">3</div>
+        <div class="flex-item">4</div>
+        <div class="flex-item">5</div>
+        <div class="flex-item">6</div>
+    </div>
+
+    <h3>align-content: align-stretch</h3>
+    <div class="flex-container align-stretch">
+        <div class="flex-item">1</div>
+        <div class="flex-item">2</div>
+        <div class="flex-item">3</div>
+        <div class="flex-item">4</div>
+        <div class="flex-item">5</div>
+        <div class="flex-item">6</div>
+    </div>
+</body>
+</html>

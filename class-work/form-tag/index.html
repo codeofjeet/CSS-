@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Form Tags Example</title>
+</head>
+<body>
+
+  <h1>HTML Form Elements Demo</h1>
+
+  <form action="/submit" method="post">
+
+    <!-- Text Input with Label -->
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+    <br><br>
+
+    <!-- Password Input -->
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password">
+    <br><br>
+
+    <!-- Email Input -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email">
+    <br><br>
+
+    <!-- Number Input -->
+    <label for="age">Age:</label>
+    <input type="number" id="age" name="age" min="1" max="120">
+    <br><br>
+
+    <!-- Date Input -->
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" name="dob">
+    <br><br>
+
+    <!-- Radio Buttons -->
+    <label>Gender:</label>
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Female</label>
+    <br><br>
+
+    <!-- Checkbox -->
+    <label>Skills:</label>
+    <input type="checkbox" id="html" name="skill" value="HTML">
+    <label for="html">HTML</label>
+    <input type="checkbox" id="css" name="skill" value="CSS">
+    <label for="css">CSS</label>
+    <input type="checkbox" id="js" name="skill" value="JavaScript">
+    <label for="js">JavaScript</label>
+    <br><br>
+
+    <!-- Textarea -->
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" rows="4" cols="40"></textarea>
+    <br><br>
+
+    <!-- Dropdown -->
+    <label for="country">Country:</label>
+    <select id="country" name="country">
+      <optgroup label="Asia">
+        <option value="india">India</option>
+        <option value="china">China</option>
+      </optgroup>
+      <optgroup label="Europe">
+        <option value="germany">Germany</option>
+        <option value="france">France</option>
+      </optgroup>
+    </select>
+    <br><br>
+
+    <!-- Datalist -->
+    <label for="browser">Choose a browser:</label>
+    <input list="browsers" id="browser" name="browser">
+    <datalist id="browsers">
+      <option value="Chrome">
+      <option value="Firefox">
+      <option value="Edge">
+      <option value="Safari">
+    </datalist>
+    <br><br>
+
+    <!-- File Upload -->
+    <label for="file">Upload File:</label>
+    <input type="file" id="file" name="file">
+    <br><br>
+
+    <!-- Range Slider -->
+    <label for="volume">Volume:</label>
+    <input type="range" id="volume" name="volume" min="0" max="100">
+    <br><br>
+
+    <!-- Color Picker -->
+    <label for="favcolor">Favorite Color:</label>
+    <input type="color" id="favcolor" name="favcolor">
+    <br><br>
+
+    <!-- URL Input -->
+    <label for="website">Website:</label>
+    <input type="url" id="website" name="website">
+    <br><br>
+
+    <!-- Hidden Input -->
+    <input type="hidden" name="user_id" value="12345">
+
+    <!-- Output Element -->
+    <label for="num1">Number 1:</label>
+    <input type="number" id="num1" oninput="calculateSum()" value="0">
+    <label for="num2">Number 2:</label>
+    <input type="number" id="num2" oninput="calculateSum()" value="0">
+    <br>
+    Sum: <output id="sum">0</output>
+    <br><br>
+
+    <!-- Fieldset and Legend -->
+    <fieldset>
+      <legend>Account Info</legend>
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username"><br><br>
+      <label for="acc-password">Password:</label>
+      <input type="password" id="acc-password" name="acc-password">
+    </fieldset>
+    <br>
+
+    <!-- Buttons -->
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+    <button type="button" onclick="alert('Hello!')">Click Me</button>
+
+  </form>
+
+  <!-- JavaScript for Output -->
+  <script>
+    function calculateSum() {
+      const num1 = parseFloat(document.getElementById("num1").value) || 0;
+      const num2 = parseFloat(document.getElementById("num2").value) || 0;
+      document.getElementById("sum").value = num1 + num2;
+    }
+  </script>
+
+</body>
+</html>

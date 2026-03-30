@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .flex-container {
+            display: flex;
+            margin-bottom: 20px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            width: 400px; /* Limiting the width to force shrinking */
+        }
+
+        .flex-item {
+            background-color: lightblue;
+            padding: 10px;
+            margin: 5px;
+            text-align: center;
+            border: 1px solid #333;
+            width: 200px; /* Setting a base width for demonstration */
+        }
+
+        .flex-shrink-1 {
+            flex-shrink: 1;
+        }
+
+        .flex-shrink-2 {
+            flex-shrink: 2;
+        }
+
+        .flex-shrink-3 {
+            flex-shrink: 3;
+        }
+    </style>
+</head>
+<body>
+    <h1>Flex Shrink Example</h1>
+    <div class="flex-container">
+        <div class="flex-item flex-shrink-1">1</div>
+        <div class="flex-item flex-shrink-2">2</div>
+        <div class="flex-item flex-shrink-3">3</div>
+    </div>
+    
+    <h3>flex-shrink Property Values</h3>
+    <ul>
+    <li>The first item with flex-shrink: 1 will shrink at a normal rate relative to other items.</li>
+    <li>The second item with flex-shrink: 2 will shrink at twice the rate of the first item.</li>
+    <li>The third item with flex-shrink: 3 will shrink at three times the rate of the first item.</li>
+</ul>
+</body>
+</html>

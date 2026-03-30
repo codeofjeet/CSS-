@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naming Grid Items with grid-area</title>
+
+    <style>
+        h1{
+            text-align: center;
+        }
+
+        .container {
+            display: grid;
+            grid-template-areas:
+                'header header header header header header'
+                'menu main main main main right'
+                'menu footer footer footer footer footer';
+            gap: 10px;
+            padding: 10px;         
+            background-color:blueviolet;
+            
+        }
+
+        .container > div {
+            background-color:brown;
+            border: 1px solid black;
+            padding: 10px;
+            font-size: 30px;
+            text-align: center;
+        }
+
+        .d1 { grid-area: header; }
+        .d2 { grid-area: menu; }
+        .d3 { grid-area: main; }
+        .d4 { grid-area: right; }
+        .d5 { grid-area: footer; }
+
+    </style>
+
+</head>
+<body>
+    <h1>Naming Grid Items with grid-area</h1>
+    <div class="container">
+        <div class="d1" >Header</div>
+        <div class="d2">Menu</div>
+        <div class="d3">Main</div>
+        <div class="d4">Right</div>
+        <div class="d5">Footer</div>
+    </div>
+</body>
+</html>

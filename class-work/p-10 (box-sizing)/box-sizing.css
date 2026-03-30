@@ -1,0 +1,43 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+h1{
+    text-align: center;
+}
+
+.container{
+    width: 400px;
+    height: 400px;
+    background-color: blue;
+    border: 5px solid black;
+    margin:auto;
+    font-size: 20px;
+    color: white;
+}
+
+/* .child{
+    box-sizing: content-box;
+    width: 100%;
+    height: 200px;
+} */
+
+
+/* .child{
+    box-sizing: content-box;
+    width: 100%;
+    height: 200px;
+    background-color: brown;
+    border: 5px solid yellow;
+    padding: 10px;
+} */
+
+.child{
+    box-sizing: border-box;
+    width: 100%;
+    height: 200px;
+    background-color: brown;
+    border: 5px solid yellow;
+    padding: 10px;
+}

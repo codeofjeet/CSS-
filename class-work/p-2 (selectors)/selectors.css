@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+    color:red;
+}
+
+h1{
+    color: blue;
+}
+
+#myid{
+    color: darkgreen;
+}
+
+.myclass{
+    color:darkmagenta;
+}

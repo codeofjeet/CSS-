@@ -1,0 +1,49 @@
+div{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+}
+
+#container{
+    width: 800px;
+    height: 400px;
+    display: flex;
+    flex-direction: row;  /* row-reverse, column, column-reverse */
+}
+
+#container1{
+    width: 800px;
+    height: 400px;
+    display: flex;
+    flex-direction: column; 
+}
+
+#container2{
+    width: 800px;
+    height: 400px;
+    display: flex;
+    flex-direction: row-reverse;  
+}
+
+#container3{
+    width: 800px;
+    height: 400px;
+    display: flex;
+    flex-direction: column-reverse;  
+}
+
+#boxOne{
+    background-color: aqua;
+}
+
+#boxTwo{
+    background-color: blue;
+}
+
+#boxThree{
+    background-color: brown;
+}
+
+#boxFour{
+    background-color: blueviolet;
+}

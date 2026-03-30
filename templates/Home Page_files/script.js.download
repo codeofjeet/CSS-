@@ -1,0 +1,530 @@
+function myFunction() {
+    var x = document.getElementById("myTopnav");
+    if (x.className === "topnav") {
+      x.className += " responsive";
+    } else {
+      x.className = "topnav";
+    }
+  }
+  
+  window.onscroll = function() {myFunction()};
+  
+  var navbar = document.getElementById("myTopnav1");
+  var sticky = navbar.offsetTop;
+  
+  function myFunction() {
+    if((document.body.scrollTop > 1500 || document.documentElement.scrollTop > 1500) && (document.body.scrollTop < 2000 || document.documentElement.scrollTop < 2000))
+      {
+        timeshow();
+      }
+
+    if (window.scrollY >= sticky) {
+      navbar.classList.add("sticky")
+    } else {
+      navbar.classList.remove("sticky");
+    }
+  
+    if((document.body.scrollTop > 180 || document.documentElement.scrollTop > 180) && (screen.width>=950) )
+    {
+      document.getElementById("myTopnav1").style.display="block";
+  
+    }
+    else
+    {
+      document.getElementById("myTopnav1").style.display="none"; 
+    }
+  }
+  
+  function displaycontent()
+  {
+    var text1="WELCOME TO CODE OF JEET";
+    var text2="Best Online Education Expertise";
+    let i=0;
+    let j=0;
+  
+    function typeeffect1()
+    {
+        if(i < text1.length)
+        {
+          document.getElementById("welcome").innerHTML+=text1.charAt(i);
+          i++;
+          setTimeout(typeeffect1,80);
+        }
+        else
+        {
+          typeeffect2();
+        }
+    }
+    typeeffect1();
+  
+    function typeeffect2()
+    {
+        if(j < text2.length)
+        {
+          document.getElementById("best").innerHTML+=text2.charAt(j);
+          j++;
+          setTimeout(typeeffect2,80);
+        }
+        else
+        {
+          typeeffect3();
+        }
+    }
+  
+    function typeeffect3()
+    {
+        document.getElementById("motivation").style.display="block";
+    }
+  }
+  let promise = new Promise(function (resolve, reject) {
+          setTimeout(function(){ resolve(); }, 1000);
+        }).
+        then(function() {
+           return document.getElementById("myTopnav").style.display="block";
+        }).
+        then(function(){
+          if(screen.width>=200)
+          {
+          displaycontent();
+          document.getElementById("quotes").style.display="block";
+          }
+          return 1;
+        })
+  
+    function myFunction1(x) 
+    {
+      var con=document.getElementById("contact");
+      var abt=document.getElementById("about");
+      if(typeof myFunction1.counter=="undefined")
+      {
+      myFunction1.counter=0;
+      }
+      
+      if(myFunction1.counter%2==0)
+      {
+          con.style.display="block";
+          abt.style.display="block";
+      }
+      else
+      {
+          con.style.display="none";
+          abt.style.display="none";
+      }
+      x.classList.toggle("change");
+      ++myFunction1.counter;
+    }
+  
+    function myFunction2(x)
+    {
+      var sd=document.getElementById("sd");
+      if(typeof myFunction2.counter=="undefined")
+      {
+         myFunction2.counter=0;
+      }
+      
+      if(myFunction2.counter%2==0)
+      {
+          sd.style.display="block";
+      }
+      else
+      {
+          sd.style.display="none";  
+      }
+      x.classList.toggle("change1");
+      ++myFunction2.counter;
+    }
+  
+  function changeicon()
+  {
+    const images = [
+        {img:"education/pic1.png", time:3000},
+        {img:"education/pic2.png", time:3000},
+        {img:"education/pic3.png", time:3000},
+        {img:"education/pic4.png", time:3000},
+        {img:"education/pic5.png", time:3000},
+        {img:"education/pic6.png", time:3000},
+        {img:"education/pic7.png", time:3000},
+        {img:"education/pic8.png", time:3000},
+        {img:"education/pic9.png", time:3000},
+        {img:"education/pic10.png", time:3000},
+        {img:"education/pic11.png", time:3000},
+        {img:"education/pic12.png", time:3000},
+        {img:"education/pic13.png", time:3000},
+        {img:"education/pic14.png", time:3000},
+        {img:"education/pic15.png", time:3000},
+        {img:"education/pic16.png", time:3000},
+        {img:"education/pic17.png", time:3000},
+        {img:"education/pic18.png", time:3000},
+        {img:"education/pic19.png", time:3000},
+      ];
+  
+      //const img = document.querySelector('img');
+      var img=document.getElementById("icon");
+      var img1=document.getElementById("icon1");
+      let index = 0;
+  
+      function showNextImage()
+      {
+        const image = images[index++];
+          if(!image)
+          {
+            index=0;
+            showNextImage();
+          }
+  
+      img.src = image.img;
+      img1.src= image.img;
+      setTimeout(showNextImage, image.time);
+      };
+      showNextImage();
+  }
+
+  var elements = document.getElementsByClassName("column");
+  var i;
+  function one() 
+  {
+    for (i = 0; i < elements.length; i++) 
+      {
+        elements[i].style.flex = "100%";
+      }
+  }
+
+  function two() 
+  {
+    for (i = 0; i < elements.length; i++) 
+      {
+        elements[i].style.flex = "50%";
+      }
+  }
+
+  function four() 
+  {
+    for (i = 0; i < elements.length; i++) 
+      {
+        elements[i].style.flex = "25%";
+      }
+  }
+
+  var header = document.getElementById("myHeader");
+  var btns = header.getElementsByClassName("btn");
+  for (var i = 0; i < btns.length; i++) {
+  btns[i].addEventListener("click", function() {
+    var current = document.getElementsByClassName("active");
+    current[0].className = current[0].className.replace(" active", "");
+    this.className += " active";
+  });
+}
+
+  function scrollFunctiontext()
+  {
+    let slideIndex = 0;
+    showSlides();
+
+    function showSlides() 
+    {
+      let i;
+      let slides = document.getElementsByClassName("behindsuccesstext");
+      for (i = 0; i < slides.length; i++) 
+      {
+          slides[i].style.display = "none";  
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) 
+      {
+        slideIndex = 1
+      }   
+  
+      slides[slideIndex-1].style.display = "block";  
+      setTimeout(showSlides, 3000); 
+    }
+  }
+
+  function timeshow() 
+  {
+    var i=1;
+    var j=1;
+    var k=1;
+    var l=1;
+    showText();
+
+      function showText()
+      {
+        document.getElementById("program").innerHTML=i + " +";
+        document.getElementById("htmlcss").innerHTML=j + " +";
+        document.getElementById("algo").innerHTML=k;
+        document.getElementById("roadmap").innerHTML=l;
+        i++;
+          if(i % 3 ==0)
+          {
+            if(j<250)
+            {
+              j++;
+            }
+          }
+          if(i % 10 ==0)
+          {
+            if(k<100)
+            {
+              k++;
+            }
+          }
+          if(i % 40 ==0)
+          {
+            if(l<25)
+            {
+              l++;
+            }
+          }
+          if(i>1000)
+          {
+            return;
+          }
+          setTimeout(showText,3);
+                            
+        }
+    }
+  
+    function validateForm()
+    {
+        var fn=document.getElementById("fn").value;
+            if(fn=="")
+            {
+                resetErrorMsg();
+                document.getElementById('errormsg').innerHTML = "Please Enter First Name";
+                document.getElementById("fn").focus();
+                document.getElementById('errormsg').style.display = "block";
+                return false;
+            }else{
+                document.getElementById('errormsg').style.display = "none";
+            }
+            
+        var ln=document.getElementById("ln").value;
+            if(ln=="")
+            {
+                resetErrorMsg();
+                document.getElementById('errormsg').innerHTML = "Please Enter Lirst Name";
+                document.getElementById("ln").focus();
+                document.getElementById('errormsg').style.display = "block";
+                return false;
+            }else{
+                document.getElementById('errormsg').style.display = "none";
+            }
+
+        var dt=document.getElementById("dt").value;
+            if(dt=="")
+            {
+                resetErrorMsg();
+                document.getElementById('errormsg').innerHTML = "Please Enter DOB";
+                document.getElementById("dt").focus();
+                document.getElementById('errormsg').style.display = "block";
+                return false;
+            }else{
+                document.getElementById('errormsg').style.display = "none";
+            }
+
+        var ct=document.getElementById("city").value;
+            if(ct=="")
+            {
+                resetErrorMsg();
+                document.getElementById('errormsg').innerHTML = "Please Select City";
+                document.getElementById("city").focus();
+                document.getElementById('errormsg').style.display = "block";
+                return false;
+            }else{
+                document.getElementById('errormsg').style.display = "none";
+            }
+
+        var st=document.getElementById("state").value;
+            if(st=="")
+            {
+                resetErrorMsg();
+                document.getElementById('errormsg').innerHTML = "Please Select State";
+                document.getElementById("state").focus();
+                document.getElementById('errormsg').style.display = "block";
+                return false;
+            }else{
+                document.getElementById('errormsg').style.display = "none";
+            }
+
+        var country=document.getElementById("country").value;
+            if(country=="")
+            {
+                resetErrorMsg();
+                document.getElementById('errormsg').innerHTML = "Please Select Country";
+                document.getElementById("country").focus();
+                document.getElementById('errormsg').style.display = "block";
+                return false;
+            }else{
+                document.getElementById('errormsg').style.display = "none";
+            }
+
+    var telephone=document.getElementById("tel").value;
+    var a=parseInt(telephone);
+    var c=parseInt(a/100000000)
+    
+    if(isNaN(telephone))//if(typeof c1==="number")
+    {
+        resetErrorMsg();
+        document.getElementById('errormsg').innerHTML = "Please Enter Valid Telephone NO";
+        document.getElementById("tel").focus();
+        document.getElementById('errormsg').style.display = "block";
+        return false;
+    }
+    else if(telephone.length<10)
+    {
+            resetErrorMsg();
+            document.getElementById('errormsg').innerHTML = "Please Enter 10 Digit Telephone No";
+            document.getElementById("tel").focus();
+            document.getElementById('errormsg').style.display = "block";
+            return false;  
+    }
+    else if((c!=99) && (c!=88) && (c!=78) && (c!=98) && (c!=94))
+    {
+        resetErrorMsg();
+        document.getElementById('errormsg').innerHTML = "Please Start Right Telephone No";
+        document.getElementById("tel").focus();
+        document.getElementById('errormsg').style.display = "block";
+        return false;
+    }
+    else 
+    { 
+        document.getElementById('errormsg').style.display = "none";
+    }
+
+    var email=document.getElementById("email").value
+    var y = email.indexOf("@");
+    var z = email.indexOf(".");
+        if(y<1 || z<y+2 || z+2>=email.length)
+        {
+           resetErrorMsg();
+            document.getElementById('errormsg').innerHTML = "Please Enter Right E-Mail";
+            document.getElementById("email").focus();
+            document.getElementById('errormsg').style.display = "block";
+            return false;
+        }
+
+    /*var password=document.getElementById("password").value;
+    const format=/[!@#$%^&*()_+\-=\[\]{};':"\\|,.<>\?]/;
+    const no=/\d+/;
+    const check=password.match(format);
+    const checkno=password.match(no);
+        if(password.length>=6 && password.length<=12)
+        {
+            if(check!=null)
+            {
+                if(checkno==null)
+                {
+                    resetErrorMsg();
+                    document.getElementById('errormsg').innerHTML = "Please Enter Numeric";
+                    document.getElementById("password").focus();
+                    document.getElementById('errormsg').style.display = "block";
+                    return false;
+                }
+            }
+            else
+            {
+                resetErrorMsg();
+                document.getElementById('errormsg').innerHTML = "Please Enter Symbol";
+                document.getElementById("password").focus();
+                document.getElementById('errormsg').style.display = "block";
+                return false;
+            }
+        }
+        else
+        {
+                resetErrorMsg();
+                document.getElementById('errormsg').innerHTML = "Range is 6-12 Char";
+                document.getElementById("password").focus();
+                document.getElementById('errormsg').style.display = "block";
+                return false;
+        }
+
+        var cpassword=document.getElementById("cpassword").value
+            if(password!=cpassword)
+            {
+                resetErrorMsg();
+                document.getElementById('errormsg').innerHTML = "Password Not Match";
+                document.getElementById("cpassword").focus();
+                document.getElementById('errormsg').style.display = "block";
+                return false;
+            }
+        */
+        var cotp=document.getElementById("cotp").value;
+        var lotp=document.getElementById("otp").innerHTML;
+            if(cotp!=lotp)
+            {
+                resetErrorMsg();
+                document.getElementById('errormsg').innerHTML = "OTP Not Match";
+                document.getElementById("cotp").focus();
+                document.getElementById('errormsg').style.display = "block";
+                return false;
+            }
+           var detail = fn + " " + ln;
+            localStorage.setItem('dtl', detail);
+            
+    }
+
+   function showpassword()
+    {
+        var x = document.getElementById("password");
+            if(x.type==="password")
+            {
+                x.type="text";
+            }
+            else
+            {
+                x.type="password";
+            }
+    }
+
+    function showcpassword()
+    {
+        var x = document.getElementById("cpassword");
+            if(x.type==="password")
+            {
+                x.type="text";
+            }
+            else
+            {
+                x.type="password";
+            }
+    }
+
+    function otp()
+{
+    var otp=Math.floor(Math.random()*1000000);  
+    document.getElementById("otp").style.fontFamily="arial";
+    document.getElementById("otp").style.fontSize="20px";
+    document.getElementById("otp").innerHTML=otp;
+
+    setInterval(flashText,1000);
+        
+    function flashText()
+    {
+        const oelem = document.getElementById("otp");
+        //oelem.className = oelem.className === "green ? "red" : "green";
+        if(oelem.className==="green")
+        {
+            oelem.className="red";
+        }
+
+        else if(oelem.className==="red")
+        {
+            oelem.className="blue";
+        }
+
+        else if(oelem.className==="blue")
+        {
+            oelem.className="brown";
+        }
+        else
+        {
+            oelem.className="green";
+        }
+    }
+}
+
+function resetErrorMsg()
+{
+    document.getElementById('errormsg').style.display = "none";
+}

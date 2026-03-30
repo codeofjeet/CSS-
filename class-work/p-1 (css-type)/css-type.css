@@ -1,0 +1,35 @@
+.one{
+    height: 200px;
+    width: 200px;
+    border: 1px solid red;
+    background-color: green;
+    color: white;
+}
+
+.two{
+    width: 1000px;
+    height: 400px;
+    background-color: beige;
+    border: 1px solid;
+    margin-top: 50px;
+    
+}
+
+.two div{
+    width: 200px;
+    height: 200px;
+    display: inline-block;
+    margin: 25px;
+}
+
+#a1{
+    background-color: blue;
+}
+
+#a2{
+    background-color: blueviolet;
+}
+
+#a3{
+    background-color: brown;
+}

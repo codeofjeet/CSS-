@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The place-content Property</title>
+
+    <style>
+        h1{
+            text-align: center;
+        }
+
+        .container {
+            display: grid;
+            height: 400px;
+            grid-template-columns: 200px 200px 200px;
+
+            /* place-content: center; */
+            place-content: end space-between;
+            
+            gap: 10px;
+            background-color:blueviolet;
+            padding: 10px;
+        }
+
+        .container > div {
+            background-color:brown;
+            border: 1px solid black;
+            padding: 10px;
+            font-size: 30px;
+            text-align: center;
+        }
+    </style>
+
+</head>
+<body>
+    <h1>The place-content Property</h1>
+    <div class="container">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+    </div>
+</body>
+</html>

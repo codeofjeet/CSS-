@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<!-- saved from url=(0024)http://localhost/mysite/ -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="./Home Page_files/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body onload="changeicon()">
+  <div class="main">
+      <div class="logodiv">
+          <div class="companylogo">
+              <img src="./Home Page_files/logo.jpeg">
+          </div>          <!-- div comanylogo closed --> 
+             
+          <div class="fullname">
+             <img src="./Home Page_files/fullname.png">
+          </div>        <!-- div fullname closed --> 
+      </div>      <!-- div logodiv closed --> 
+
+      <div class="maindiv">
+        <img src="./Home Page_files/girl5.jpg">
+
+        <div class="quotes animation1 fade" id="quotes" style="display: block;">
+            <span class="welcome" id="welcome">WELCOME TO CODE OF JEET</span><br><br>
+            <span class="best" id="best">Best Online Education Expertise</span><br>
+            <span class="best" id="expertise"></span>
+            <div class="motivation" id="motivation" style="display: block;"><p>“The beautiful thing about learning <br>is that no one can take it away from you.”</p></div>
+        </div>    <!-- div quotes and animation1, fade closed --> 
+
+        <div class="contactus" id="contact">
+            <button onclick="window.location.href=&#39;http://localhost/mysite/contactus.php&#39;;">Contact Us</button>
+        </div>      <!-- div contactus closed --> 
+
+        <div class="aboutus" id="about">
+          <button onclick="window.location.href=&#39;http://localhost/mysite/aboutus.php&#39;;">About Us</button>
+        </div>      <!-- div aboutus closed --> 
+
+        <div class="aboutcontus">
+          <div class="container" onclick="myFunction1(this)">
+            <div class="bar1"></div>
+            <div class="bar2"></div>
+            <div class="bar3"></div>
+          </div>      <!-- div container closed --> 
+        </div>    <!-- div aboutcontus  closed --> 
+
+        <div class="topnav animation1" id="myTopnav" style="display: block;">
+            <a href="http://localhost/mysite/index.php" class="active">Home</a>
+            <a href="javascript:void(0);">Html</a>
+            <a href="javascript:void(0);">Css</a>
+            <a href="javascript:void(0);">JavaScript</a>
+            <a href="http://localhost/mysite/c-prog/cprogpage.php">'C'</a>
+            <a href="javascript:void(0);">'C++'</a>
+            <a href="javascript:void(0);">Java</a>
+            <a href="javascript:void(0);">DSA</a>
+            <a href="javascript:void(0);">Notes</a>
+          <a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">☰</a>
+
+          <div class="search-container">
+                <input type="text" placeholder="Search.." name="search" id="search">
+                <button><img src="http://localhost/mysite/education/pic9.png" id="icon" style="margin-top: 10px;"></button>
+          </div>    <!-- div search-container  closed --> 
+        </div>    <!-- div topnave closed --> 
+
+        <div class="topnav1 fade" id="myTopnav1">
+
+          <div class="companylogo1">
+            <img src="./Home Page_files/logo.jpeg">
+          </div>    <!-- div companylogo1  closed --> 
+
+          <a href="http://localhost/mysite/index.php" class="active">Home</a>
+            <a href="javascript:void(0);">Html</a>
+            <a href="javascript:void(0);">Css</a>
+            <a href="javascript:void(0);">JavaScript</a>
+            <a href="http://localhost/mysite/c-prog/cprogpage.php">'C'</a>
+            <a href="javascript:void(0);">'C++'</a>
+            <a href="javascript:void(0);">Java</a>
+            <a href="javascript:void(0);">DSA</a>
+            <a href="javascript:void(0);">Notes</a>
+          <a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">☰</a>
+
+          <div class="search-container">
+                <input type="text" placeholder="Search.." name="search" id="search">
+                <button><img src="http://localhost/mysite/education/pic9.png" id="icon1" style="margin-top: 10px;"></button>
+          </div>      <!-- div search-container  closed --> 
+
+          <div class="fullname1">
+            <img src="./Home Page_files/fullname.png">
+          </div>      <!-- div fullname1  closed --> 
+        </div>      <!-- div topnav1 closed --> 
+
+          <div id="mySidenav" class="sidenav">
+              <a href="javascript:void(0);" id="facebook">Facebook</a>
+              <a href="javascript:void(0);" id="youtube">YouTube</a>
+              <a href="javascript:void(0);" id="twiter">Twiter</a>
+              <a href="javascript:void(0);" id="instagram">Instagram</a>
+          </div>    <!-- div sidenav  closed --> 
+
+      </div>    <!-- div maindiv  closed --> 
+
+      <div class="quotationsocial">
+        <div class="msocial" onclick="myFunction2(this)">
+            <div class="bara" style="margin-top: 50px;"></div>
+            <div class="barb"></div>
+            <div class="barc"></div>
+        </div>      <!-- div msocial closed -->
+
+          <div class="socialdiv" id="sd">
+            <div class="facebook">FACEBOOK</div>
+            <div class="youtube">YOUTUBE</div>
+            <div class="twiter">TWITER</div>
+            <div class="instagram">INSTAGRAM</div>
+          </div>    <!-- div socialdiv closed -->
+
+        <div class="quotes1">
+          <p class="welcome" style="font-size:2.5vw;">WELCOME TO CODE OF JEET</p>
+          <span class="best" style="font-size:3vw;">Best Online Education</span>
+          <span class="best" style="font-size:3vw;">Expertise</span>
+          <p style="font-size: 2.5vw;">“The beautiful thing about learning is that no one can take it away from you.”</p>
+      </div>    <!-- div quotes and animation1, fade closed --> 
+      </div>    <!-- div quotationsocial closed --> 
+
+      <div class="Benifits">
+        <div class="textheading">
+          <p class="ANYTHING" style="font-size: 2vw;">LEARN <span style="color: darkorange;">ANYTHING</span> </p> 
+          <span>Benifits About <span id="online" style="color: rgb(255, 3, 255);"> Online </span> Learning <span id="Expertise" style="color: aqua;">Expertise</span></span>
+        </div>  <!-- div textheading closed-->
+
+        <div class="image"><img src="./Home Page_files/newgirl1.png" style="width:100%; height:100%"></div>   <!-- div image closed-->
+
+        <div class="OnlineExpertise">
+            <div class="information">
+                <div class="infoimage"><img src="./Home Page_files/all-program.png"></div>
+                <h1 class="informationtext">Maximum Programs of<br>Popular Programming</h1>
+               <div class="overlay">
+                <div class="text">C, C++, Java, JavaScript, Python, HTML, CSS</div>
+              </div>
+            </div>
+
+            <div class="information">
+              <div class="infoimage"><img src="./Home Page_files/programmer-expert.png"></div>
+              <h1 class="informationtext">Learn with Expert</h1>
+              <div class="overlay">
+                <div class="text">Skills and expand your creative output, it's crucial to learn from experts. </div>
+              </div>
+            </div>
+
+            <div class="information">
+              <div class="infoimage"><img src="./Home Page_files/algorithm.png"></div>
+              <h1 class="informationtext">Data Structures and Algorithms</h1>
+              <div class="overlay">
+                <div class="text">Familiarize yourself with common DSA such as lists, trees, maps, graphs, Big-O analysis, and more!</div>
+              </div>
+            </div>
+
+            <div class="information">
+              <div class="infoimage"><img src="./Home Page_files/notes.png"></div>
+              <h1 class="informationtext">Easy and Simple Notes</h1>
+              <div class="overlay">
+                <div class="text">Quick to write and correct, tightly focused, and easy to review, and can be read (and comprehended) rapidly.</div>
+              </div>
+            </div>
+
+            <div class="information">
+              <div class="infoimage"><img src="./Home Page_files/problem-solution.png"></div>
+              <h1 class="informationtext">Your Problem Solution</h1>
+              <div class="overlay">
+                <div class="text">We focus on resolving each smaller piece of the problem individually.</div>
+              </div>
+            </div>
+
+            <div class="information">
+              <div class="infoimage"><img src="./Home Page_files/road-map.png"></div>
+              <h1 class="informationtext">Road Map of Popular Curses</h1>
+              <div class="overlay">
+                <div class="text">We've created some diagrams to show you how some of the courses link together.</div>
+              </div>
+            </div>
+
+            <div class="information">
+              <div class="infoimage"><img src="./Home Page_files/your-solution.png"></div>
+              <h1 class="informationtext">Give Your Solution</h1>
+              <div class="overlay">
+                <div class="text">You can give your solution.</div>
+              </div>
+            </div>
+
+            <div class="information">
+              <div class="infoimage"><img src="./Home Page_files/road-map.png"></div>
+              <h1 class="informationtext">Road Map of Popular Curses</h1>
+              <div class="overlay">
+                <div class="text">You can give your solution.</div>
+              </div>
+            </div>
+        </div>      <!-- div OnlineExpertiese closed --> 
+
+        <div class="totalcount">
+          <div class="totalcountdiv">
+            <div class="totalcountimage"><img src="./Home Page_files/progrme.png" style="width: 75%; height: 75%; margin-left:13%; margin-top:10%;"></div>
+            <div class="amountsubject" style="border-right:2px solid white">
+              <h1 class="best" style="font-size:2.5vw; padding-top: 10%;" id="program"></h1>
+              <p class="welcome" style="font-size:1.5vw;">Programs</p>
+            </div>  <!-- div amountsubject closed-->
+          </div>    <!-- div totalcountdiv closed--> 
+          
+          <div class="totalcountdiv">
+            <div class="totalcountimage"><img src="./Home Page_files/html-css.png" style="width: 75%; height: 75%; margin-left:13%; margin-top:12%;"></div>
+            <div class="amountsubject" style="border-right:2px solid white">
+              <h1 class="best" style="font-size:2.5vw; padding-top: 10%;" id="htmlcss"></h1>
+              <p class="welcome" style="font-size:1.5vw;">HTML, CSS Programs</p>
+            </div>  <!-- div amountsubject closed-->
+          </div>    <!-- div totalcountdiv closed--> 
+
+          <div class="totalcountdiv">
+            <div class="totalcountimage"><img src="./Home Page_files/algorithms.png" style="width: 75%; height: 75%; margin-left:13%; margin-top:12%;"></div>
+            <div class="amountsubject" style="border-right:2px solid white">
+              <h1 class="best" style="font-size:2.5vw; padding-top: 10%;" id="algo"></h1>
+              <p class="welcome" style="font-size:1.5vw;">Algorithms</p>
+            </div>  <!-- div amountsubject closed-->
+          </div>    <!-- div totalcountdiv closed--> 
+
+          <div class="totalcountdiv">
+            <div class="totalcountimage"><img src="./Home Page_files/roadmap.png" style="width: 75%; height: 75%; margin-left:14%; margin-top:12%;"></div>
+            <div class="amountsubject">
+              <h1 class="best" style="font-size:2.5vw; padding-top: 10%;" id="roadmap"></h1>
+              <p class="welcome" style="font-size:1.5vw;">Road Maps</p>
+            </div>  <!-- div amountsubject closed-->
+          </div>    <!-- div totalcountdiv closed--> 
+        </div>    <!-- div totalcount closed -->
+
+       <div class="divourwork">
+          <div class="ourwork" id="mywork">
+            <h1 class="best" style="font-size:2.5vw;">Our Website Work</h1>
+            <p style="color:white">Click on the buttons to change the grid view.</p>
+            <button class="btn" onclick="one()">1</button>
+            <button class="btn active" onclick="two()">2</button>
+            <button class="btn" onclick="four()">4</button>
+          </div>   <!-- div ourwork closed -->
+
+          <div class="row"> 
+            <div class="column">
+              <img src="./Home Page_files/p1.jpg" style="width:100%">
+              <img src="./Home Page_files/p2.jpg" style="width:100%">
+              <img src="./Home Page_files/p3.jpg" style="width:100%">
+              <img src="./Home Page_files/p4.jpg" style="width:100%">
+              <img src="./Home Page_files/p5.jpg" style="width:100%">
+              <img src="./Home Page_files/p6.jpg" style="width:100%">
+              <img src="./Home Page_files/p7.jpg" style="width:100%">
+            </div>
+
+            <div class="column">
+              <img src="./Home Page_files/p8.jpg" style="width:100%">
+              <img src="./Home Page_files/p7.jpg" style="width:100%">
+              <img src="./Home Page_files/p6.jpg" style="width:100%">
+              <img src="./Home Page_files/p5.jpg" style="width:100%">
+              <img src="./Home Page_files/p9.jpg" style="width:100%">
+              <img src="./Home Page_files/p3.jpg" style="width:100%">
+              <img src="./Home Page_files/p2.jpg" style="width:100%">
+            </div>  
+
+            <div class="column">
+              <img src="./Home Page_files/p1.jpg" style="width:100%">
+              <img src="./Home Page_files/p2.jpg" style="width:100%">
+              <img src="./Home Page_files/p3.jpg" style="width:100%">
+              <img src="./Home Page_files/p4.jpg" style="width:100%">
+              <img src="./Home Page_files/p5.jpg" style="width:100%">
+              <img src="./Home Page_files/p6.jpg" style="width:100%">
+              <img src="./Home Page_files/p7.jpg" style="width:100%">
+            </div>
+
+            <div class="column">
+              <img src="./Home Page_files/p8.jpg" style="width:100%">
+              <img src="./Home Page_files/p7.jpg" style="width:100%">
+              <img src="./Home Page_files/p6.jpg" style="width:100%">
+              <img src="./Home Page_files/p5.jpg" style="width:100%">
+              <img src="./Home Page_files/p9.jpg" style="width:100%">
+              <img src="./Home Page_files/p3.jpg" style="width:100%">
+              <img src="./Home Page_files/p2.jpg" style="width:100%">
+            </div>    
+          </div>    <!-- div row closed -->
+           <!-- div divourwork closed> -->
+       
+      </div>    <!-- div benifits closed -->  
+
+      <div class="projectimagediv">
+        <div class="websitedevpmail">
+          <div class="websitedevmailtext">
+            <span style="color:white; font-size:1.6vw;">Let discuss the project</span><br>
+            <span style="color:yellow; font-size:2.5vw;">Drop us a word and we will get back to you with a no-obligatory quotation of your project.</span>
+          </div>      <!-- div websitedevmailtext closed -->
+          <div class="websitedevmailbox">
+            <form action="http://localhost/mysite/project.php" method="post">
+              <div style="margin-top:15%; margin-left:13%">
+              <input type="text" placeholder="Full Name" name="name" onfocus="this.placeholder=&#39;&#39;" onblur="this.placeholder=&#39;Full Name&#39;" size="30" required="">
+              </div>
+              <div style="margin-top:10%; margin-left:13%">
+              <input type="email" placeholder="Valid e-mail address" name="mail" onfocus="this.placeholder=&#39;&#39;" onblur="this.placeholder=&#39;Valid e-mail address&#39;" size="30" required="">
+              </div>
+              <div style="margin-top:10%; margin-left:8%">
+              <textarea rows="10" cols="35" name="pmsg" placeholder="Enter details here..." onfocus="this.placeholder=&#39;&#39;" onblur="this.placeholder=&#39;Enter details here...&#39;" size="30" required=""></textarea>
+              </div>
+              <div style="margin-top:5%; margin-left:30%">
+                <button type="submit" class="websitemailbutton">Send a message</button>
+              </div>
+            </form>
+          </div>    <!-- div websitedevmailbox -->
+        </div>    <!-- div websiteevemail closed -->
+      </div>  <!-- div projectimagediv closed -->
+
+      <div class="ourcourse">
+        <div class="ourcoursetext">
+            <h3 class="welcome" style="font-size:2vw;">OUR COURSES</h3>
+            <h1 class="textshadowwhitetext">Explore Our Popular Programming Language Program</h1>
+        </div>  <!-- div ourcoursetext -->
+
+        <div class="ourcoursename">
+          <div class="coursebox" onclick="window.location.href=&#39;http://localhost/mysite/c-prog/cprogpage.php&#39;;">
+            <div class="divbackimage"><img src="./Home Page_files/cb.png" style="width:50%; height:80%; margin-top: 16%; margin-left: 23%;" ;=""></div>
+            <div class="couseimage">
+              <img id="c" src="./Home Page_files/cf.png" style="width:100%; height:100%" ;="">
+            </div>
+            <div class="coursename"><h1>'C' Leng</h1></div>
+          </div>  <!-- div coursebox closed -->
+
+          <div class="coursebox">
+            <div class="divbackimage"><img src="./Home Page_files/cb++.png" style="width:50%; height:80%; margin-top: 16%; margin-left: 23%;" ;=""></div>
+            <div class="couseimage">
+              <img id="cplus" src="./Home Page_files/cf++.png" style="width:100%; height:100%" ;="">
+            </div>
+            <div class="coursename"><h1>C++ Leng</h1></div>
+          </div>  <!-- div coursebox closed -->
+
+          <div class="coursebox">
+            <div class="divbackimage"><img src="./Home Page_files/javab.png" style="width:50%; height:80%; margin-top: 16%; margin-left: 23%;" ;=""></div>
+            <div class="couseimage">
+              <img id="java" src="./Home Page_files/javaf.png" style="width:100%; height:100%" ;="">
+            </div>
+            <div class="coursename"><h1>Java Leng</h1></div>
+          </div>   <!-- div coursebox closed -->
+
+          <div class="coursebox">
+            <div class="divbackimage"><img src="./Home Page_files/pythonb.png" style="width:50%; height:80%; margin-top: 16%; margin-left: 23%;" ;=""></div>
+            <div class="couseimage">
+              <img id="python" src="./Home Page_files/pythonf.png" style="width:100%; height:100%" ;="">
+            </div>
+            <div class="coursename"><h1>Python Leng</h1></div>
+          </div>   <!-- div coursebox closed -->
+         
+          <div class="coursebox">
+            <div class="divbackimage"><img src="./Home Page_files/csharpb.png" style="width:50%; height:80%; margin-top: 16%; margin-left: 23%;" ;=""></div>
+            <div class="couseimage">
+              <img id="csharp" src="./Home Page_files/csharpf.png" style="width:100%; height:100%" ;="">
+            </div>
+            <div class="coursename"><h1>C# Leng</h1></div>
+          </div>   <!-- div coursebox closed -->
+         
+          <div class="coursebox">
+            <div class="divbackimage"><img src="./Home Page_files/nodejsb.png" style="width:50%; height:80%; margin-top: 16%; margin-left: 23%;" ;=""></div>
+            <div class="couseimage">
+              <img id="nodejsp" src="./Home Page_files/nodejsf.png" style="width:100%; height:100%" ;="">
+            </div>
+            <div class="coursename"><h1>Node Js Leng</h1></div>
+          </div>   <!-- div coursebox closed -->
+          
+          <div class="coursebox">
+            <div class="divbackimage"><img src="./Home Page_files/phpb.png" style="width:50%; height:80%; margin-top: 16%; margin-left: 23%;" ;=""></div>
+            <div class="couseimage">
+              <img id="php" src="./Home Page_files/phpf.png" style="width:100%; height:100%" ;="">
+            </div>
+            <div class="coursename"><h1>PHP Leng</h1></div>
+          </div>   <!-- div coursebox closed -->
+          
+          <div class="coursebox">
+            <div class="divbackimage"><img src="./Home Page_files/jsb.png" style="width:50%; height:80%; margin-top: 16%; margin-left: 23%;" ;=""></div>
+            <div class="couseimage">
+              <img id="js" src="./Home Page_files/jsf.png" style="width:100%; height:100%" ;="">
+            </div>
+            <div class="coursename"><h1>JavaScript Leng</h1></div>
+          </div>   <!-- div coursebox closed -->
+
+          <div class="coursebox">
+            <div class="divbackimage"><img src="./Home Page_files/cssb.png" style="width:50%; height:80%; margin-top: 16%; margin-left: 23%;" ;=""></div>
+            <div class="couseimage">
+              <img id="cssp" src="./Home Page_files/cssf.png" style="width:100%; height:100%" ;="">
+            </div>
+            <div class="coursename"><h1>CSS Leng</h1></div>
+          </div>   <!-- div coursebox closed -->
+         
+          <div class="coursebox">
+            <div class="divbackimage"><img src="./Home Page_files/htmlb.png" style="width:50%; height:80%; margin-top: 16%; margin-left: 23%;" ;=""></div>
+            <div class="couseimage">
+              <img id="htmlp" src="./Home Page_files/htmlf.png" style="width:100%; height:100%" ;="">
+            </div>
+            <div class="coursename"><h1>HTML Leng</h1></div>
+          </div>   <!-- div coursebox closed -->
+         
+          <div class="coursebox">
+            <div class="divbackimage"><img src="./Home Page_files/dsab.png" style="width:50%; height:80%; margin-top: 16%; margin-left: 23%;" ;=""></div>
+            <div class="couseimage">
+              <img id="dsa" src="./Home Page_files/dsaf.png" style="width:100%; height:100%" ;="">
+            </div>
+            <div class="coursename"><h1>Data Structure</h1></div>
+          </div>   <!-- div coursebox closed -->
+          <div class="coursebox"></div>
+        </div>
+      </div>    <!-- div ourcourse closed -->
+
+      <div class="blogdiv">
+        <div class="blogtext">
+          <p style="color:white; font-size:2vw; font-weight:900;">OUR BLOG</p>
+          <h1 class="textshadowwhitetext" style="font-size:3vw;">Recent from Blog</h1>
+        </div>
+        
+        <div class="blogimgage" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(image/blog1.jpg);">
+            <div class="blog-text">
+              <h1 style="font-size:30px">Popular Programming 2024</h1>
+              <p>Python; C; C++; Java;</p><br>
+              <button onclick="window.location.href =&#39;http://localhost/mysite/blog-site/blog.php&#39;;">Show</button>
+            </div>
+        </div>    <!-- divblogimage closed -->
+    
+        <div class="blogimgage" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(image/blog2.jpg);">
+            <div class="blog-text">
+              <h1 style="font-size:30px">Websites To Improve Your ...</h1>
+              <p>Better Programming </p><br>
+              <button>Show</button>
+            </div>
+        </div>    <!-- div blogimage closed -->
+
+        <div class="blogimgage" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(image/blog3.jpg);">
+            <div class="blog-text">
+              <h1 style="font-size:30px">Different Programming Languages</h1>
+              <p>Programming languages?</p><br>
+              <button>Show</button>
+            </div>
+        </div>    <!-- div blogimage closed -->
+       
+        <div class="blogimgage" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(image/blog4.jpg);">
+            <div class="blog-text">
+              <h1 style="font-size:30px"> Basic Computer Course</h1>
+              <p>Here are some topics</p><br>
+              <button>Show</button>
+            </div>
+        </div>    <!-- div blogimage closed -->
+      </div>   <!-- div blogdiv closed -->
+
+      
+    
+        <link rel="stylesheet" href="./Home Page_files/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    
+    <div class="newsletter">
+        <div class="leftdiv">
+            <h1>Newsletter - Stay tune and get the latest update</h1>
+        </div>
+
+        <div class="rightdiv">
+            <form id="newslatter" action="http://localhost/mysite/newsletter.php" method="post">
+            <input type="text" name="mail" placeholder="Enter Your E-mail" id="mail" onfocus="this.placeholder=&#39;&#39;" onblur="this.placeholder=&#39;Enter Your E-mail&#39;" style="placeholder::color:white;">
+            <a href="javascript:void(0);" onclick="newssubmit()"><img src="./Home Page_files/paper-plan1.png" width="35px" height="35px"></a>
+        </form>
+        </div>
+    </div>
+
+    <div class="footerdiv">
+        <h1 style="padding-top: 230px;">Want to hook better leads with<br>Hard working Digital Education</h1>
+
+        <div class="textfooter">
+            <div class="logofullname">
+                <img src="./Home Page_files/logo.png" width="50px" height="50px"><br>
+                <span style="font-size: 25px;"><b>Code of Jeet</b></span>
+            </div>
+            <div class="rightinfo">
+                <table>
+                    <tbody><tr>
+                        <th colspan="6">SITEMAP</th>
+                    </tr>
+                    <tr>
+                        <td>Home</td>
+                        <td>Contact Us</td>
+                        <td>About Us</td>
+                        <td>HTML</td>
+                        <td>CSS</td>
+                        <td>JavaScript</td>
+                    </tr>
+                    <tr>
+                        <td>C Prog</td>
+                        <td>C++ Prog</td>
+                        <td>DSA</td>
+                        <td>WebSite</td>
+                        <td>Notes</td>
+                    </tr>
+                </tbody></table>
+            </div>
+
+            <div class="bottomdiv">
+                <p>© 2024 Code of Jeet/ All right reserved/ Privacy</p>
+            </div>
+
+        </div>
+        
+    </div>
+    <div class="footersocial">
+        <div class="footersocalimg">
+            <a href="http://localhost/mysite/#"><img src="./Home Page_files/facefooter.png" height="30px" width="30px"></a>
+        </div>
+        <div class="footersocalimg">
+            <a href="http://localhost/mysite/#"><img src="./Home Page_files/instafooter.png" height="30px" width="30px"></a>
+        </div>
+        <div class="footersocalimg">
+            <a href="http://localhost/mysite/#"><img src="./Home Page_files/youtubefooter.png" height="30px" width="30px"></a>
+        </div>
+        <div class="footersocalimg">
+            <a href="http://localhost/mysite/#"><img src="./Home Page_files/whatsappfooter.png" height="30px" width="30px"></a>
+        </div>
+        <div class="footersocalimg">
+            <a href="http://localhost/mysite/#"><img src="./Home Page_files/twiterfooter.png" height="30px" width="30px"></a>
+        </div>
+    </div>
+
+        <script src="./Home Page_files/script.js.download"></script>
+
+        <script type="text/javascript">
+  </script>
+
+        <script> 
+            function newssubmit() { 
+                document.getElementById("newslatter").submit(); 
+            } 
+        </script>
+    
+
+  </div>    <!-- div main closed --> 
+
+  
+
+  <script src="./Home Page_files/script.js.download">
+
+</script>
+
+
+
+</div></body></html>

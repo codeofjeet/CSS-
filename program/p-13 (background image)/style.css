@@ -1,0 +1,49 @@
+div{
+    width: 200px;
+    height: 200px;
+    display: inline-block;
+    top: 10px;
+    left: 10px;
+    background-color: antiquewhite; 
+    color: white;
+    text-align: center;
+}
+
+#divOne{
+    position: relative;
+    background-image: url(img6.jpg);
+}
+
+#divTwo{
+    position: relative;
+    background-image: url(img6.jpg);
+    background-size: cover;
+}
+
+#divThree{
+    position: relative;
+    background-image: url(img6.jpg);
+    background-size:contain;
+}
+
+#divFour{
+    position: relative;
+    background-image: url(img6.jpg);
+    background-size:contain;
+    background-repeat: no-repeat;
+}
+
+#divFive{
+    position: relative;
+    background-image: url(img6.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+#divSix{
+    position: relative;
+    background-image: linear-gradient(transparent, grey), url(img6.jpg); 
+    background-size: cover;
+    background-position: center;
+}
+

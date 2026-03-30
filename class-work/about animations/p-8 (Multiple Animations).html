@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiple Animations</title>
+    <style>
+        .box{
+            width: 200px;
+            height: 200px;
+            background-color: brown;
+        }
+        .box {
+            animation: moveRight 3s linear infinite, fadeIn 3s linear infinite;
+        }
+
+        @keyframes moveRight {
+            from { transform: translateX(0); }
+            to { transform: translateX(200px); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Multiple Animations</h1>
+    <div class="box"></div>
+</body>
+</html>

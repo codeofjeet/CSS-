@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#h1{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.container{
+    width: 80%;
+    height: auto;
+    background-color:beige;
+    border: 1px solid black;
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+}
+
+.container div{
+    width: 200px;
+    height: 200px;
+    margin: 30px 0px 25px 55px;
+}
+
+#a1{
+    background-image: url(pic1.jpg);
+    box-shadow: 5px 5px;
+}
+
+#a2{
+    background-image: url(pic1.jpg);
+    box-shadow: 5px 5px gray;
+}
+
+#a3{
+   background-image: url(pic1.jpg);
+   box-shadow: 5px 5px 15px 5px gray; /* 15px blurred, gray box-shadow, with a spread radius of 5px */
+}
+
+#a4{
+    background-image: url(pic1.jpg);
+    box-shadow: 10px 10px 5px lightcoral inset; /* The inset parameter changes the shadow from an outer shadow (outset) to an inner shadow. */
+}
+
+#a5{
+   background-image: url(pic1.jpg);
+   box-shadow: 5px 5px 10px blue, 10px 10px 10px red, 15px 15px 15px green;
+}
+
+#a6{
+    background-image: url(pic1.jpg);
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+#a7{
+   background-image: url(pic1.jpg);
+   box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+}
+
+#a8{
+    background-image: url(pic1.jpg);
+    box-shadow: 0 26px 58px 0 rgba(0, 0, 0, 0.22),
+    0 5px 14px 0 rgba(0, 0, 0, 0.18);
+}
+
